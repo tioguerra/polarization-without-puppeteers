@@ -13,6 +13,8 @@ reach*, by Rodrigo da Silva Guerra (Universidade Federal do Rio Grande, ORCID
 | `model/model.mjs` | the agent-based model |
 | `model/simulate.mjs` | one simulation, with its options |
 | `experiments/run_all.sh` | all simulations of the article and of Online Resource 1 |
+| `experiments/run_all.mjs` | experiment grid and worker pool used by `run_all.sh` |
+| `tests/` | reproducibility checks and timing comparisons with the original revision |
 | `analysis/` | measures, numbers, tables, and figures |
 | `results/` | measures of every run, data of the example community, numbers, tables, and figures |
 
@@ -37,8 +39,7 @@ python3 analysis/make_numbers.py
 python3 analysis/figures.py
 ```
 
-To repeat the simulations from the beginning (about 6,200 runs and 5 GB of raw output in `results/raw/`), and then
-measure them:
+To run the 5,562 simulations (about 5 GB of raw output in `results/raw/`) and then measure them:
 
 ```bash
 experiments/run_all.sh
@@ -57,6 +58,55 @@ A single run, for example the community with long reach followed in the examples
 ```bash
 node model/simulate.mjs --reach 20 --seed 40203 --out results/raw/example
 ```
+
+### Running and resuming batches
+
+Both commands above use the same model. The batch command distributes independent simulations among persistent
+workers. Each worker reuses the normalized catalog and the counterpoint tables, never a community or a random stream.
+Within a simulation, the order of speakers, listeners and reactions is sequential.
+
+```bash
+experiments/run_all.sh --dry-run
+experiments/run_all.sh --group early --seed 40203 --jobs 2
+JOBS=4 experiments/run_all.sh --group main --reach 20
+```
+
+The preview counts files by name without running the model. Combine `--group`, `--seed` and `--reach` to select a
+subset. On Apple Silicon the default worker count uses the number of performance cores when available. Override it
+with `--jobs` or `JOBS`. Use `--out` to put a new batch in a separate directory. The shell script resolves relative
+paths from the repository root. `analysis/measure.py --raw PATH` changes its input only, not where it writes measures.
+Use a complete batch for the article totals.
+
+Rerun the batch command after an interruption. It checks the gzip stream, stored parameters and requested logs
+before skipping completed files. The example with counterpoint needs listeners at utterances 384 and 421. The batch
+now records rounds 0 and 1 for that run. If an older file logged only round 0, the simulator regenerates the run and
+replaces the file only if all previously recorded data match. Other incompatible files stop the batch. Use a fresh
+output directory after changing the catalog, rules or tracked person, which are not fully identified by the file format.
+
+### Numerical checks and timing
+
+Only same-issue pairs can be counterpoints. The simulator stores their squared angles and opposition signs instead of
+building the full similarity matrix. It preserves the original rounding before computing the angle. The audience
+search compares squared distances, uses `Math.hypot` near the boundary and preserves listener order before sampling.
+
+On learning a statement, the simulator updates the sum by the difference between two vectors. It rebuilds the sum
+in memory order after at most 256 changes, for logged cosines, for counterpoint weights and near decision thresholds.
+With the two supplied catalogs, 120 memory slots and 23 dimensions, a conservative component error bound relative
+to a fresh sum is `(2 × 120 + 2 × 256) × 128 × 2⁻⁵²`, below `2.2 × 10⁻¹¹`. The sign rule falls back to the full sum
+within `10⁻⁷` of zero. The gradual rule only takes the shortcut for norms at least 1, `|beta| ≤ 40`, and a draw more
+than `10⁻⁶` from the estimated probability. The slope of the probability is bounded by `|beta|/4`.
+
+```bash
+node --test --test-concurrency=1 tests/*.test.mjs
+python3 -B tests/test_analysis.py -v
+node tests/benchmark.mjs --reach 20 --seed 40203 --repeat 3
+```
+
+The comparison tests and benchmark require Git, `tar` and a clone containing the original revision
+`6f8bf2fb5e184fd9390d042b4a23c5c176abea0f`. They extract the old code and catalog to a temporary directory,
+compare the complete decompressed outputs, and report compressed byte equality separately. The benchmark times
+fresh processes, including compression and writes, alternating their order across repetitions. The Python tests
+rebuild the example from new runs and check the analysis against the archived results in a temporary directory.
 
 ## Where each result comes from
 

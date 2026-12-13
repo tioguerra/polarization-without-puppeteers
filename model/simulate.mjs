@@ -5,97 +5,204 @@
 //   [--rounds 3000] [--snapshots 0,100,3000]
 //   [--detail 0,1]   keep every listener of every utterance in these rounds
 //   [--person 218]   keep everything this person hears
-//   [--skip-existing yes]  do nothing if the output file is already there
+//   [--skip-existing yes]  reuse a compatible completed run
 //   [--first 200]    keep speaker, statement and parent utterance of every utterance in the first rounds
-import {readFileSync, writeFileSync, mkdirSync, existsSync, renameSync} from 'node:fs';
-import {gzipSync} from 'node:zlib';
-import {join, dirname} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync} from 'node:fs';
+import {join, resolve} from 'node:path';
+import {threadId} from 'node:worker_threads';
+import {gunzipSync, gzipSync} from 'node:zlib';
 import {Model, PARAMETERS} from './model.mjs';
 
-const DATA = join(dirname(fileURLToPath(import.meta.url)), '../catalog/data');
-const options = {reach: '1', listeners: '20', reply: 'yes', movement: 'yes', catalog: 'usual', beta: '', seed: '1', rounds: '3000',
-  snapshots: '0,10,25,50,100,250,500,1000,1500,2000,2500,3000', out: 'results/raw/other', detail: '', person: '-1', first: '0', 'skip-existing': 'no'};
-for (let i = 2; i < process.argv.length; i += 2) {
-  const name = process.argv[i].replace(/^--/, '');
-  if (!(name in options)) throw new Error(`Unknown option: ${name}`);
-  options[name] = process.argv[i + 1];
-}
-const reach = Number(options.reach), seed = Number(options.seed), rounds = Number(options.rounds), person = Number(options.person);
-const listeners = options.listeners === 'all' ? 'all' : Number(options.listeners), beta = options.beta === '' ? null : Number(options.beta);
-const snapshots = new Set(options.snapshots.split(',').map(Number)), detail = new Set(options.detail === '' ? [] : options.detail.split(',').map(Number));
+const DATA = join(import.meta.dirname, '../catalog/data');
+const catalogs = new Map();
+const perRound = PARAMETERS.people, cascadeStart = 1000 * perRound;
+const defaults = {
+  reach: '1', listeners: '20', reply: 'yes', movement: 'yes', catalog: 'usual', beta: '', seed: '1', rounds: '3000',
+  snapshots: '0,10,25,50,100,250,500,1000,1500,2000,2500,3000', out: 'results/raw/other',
+  detail: '', person: '-1', first: '0', 'skip-existing': 'no',
+};
 
-// Catalog: centre the scores on their mean (usual catalog only) and scale each statement to unit length.
-const statements = JSON.parse(readFileSync(join(DATA, 'statements.json'), 'utf8')), N = statements.length;
-const raw = readFileSync(join(DATA, options.catalog === 'neutral' ? 'neutral.f64' : 'scores.f64'));
-const scores = new Float64Array(raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.length)), K = scores.length / N;
-const X = new Float64Array(N * K), mean = new Float64Array(K);
-if (options.catalog === 'usual') for (let i = 0; i < N; i++) for (let k = 0; k < K; k++) mean[k] += scores[i * K + k] / N;
-for (let i = 0; i < N; i++) {
-  let norm = 0;
-  for (let k = 0; k < K; k++) { const v = scores[i * K + k] - mean[k]; X[i * K + k] = v; norm += v * v; }
-  for (let k = 0; k < K; k++) X[i * K + k] /= Math.sqrt(norm);
-}
-
-const name = [listeners === 'all' ? 'all' : `R${reach}`, options.reply === 'yes' ? 'reply' : 'noreply',
-  listeners !== 'all' && listeners !== 20 ? `L${listeners}` : '', options.movement === 'yes' ? '' : 'still', beta === null ? '' : `beta${beta}`,
-  `s${seed}`].filter(Boolean).join('_');
-const file = join(options.out, `${name}.json.gz`);
-if (options['skip-existing'] === 'yes' && existsSync(file)) process.exit(0);
-const start = Date.now();
-const model = new Model({vectors: X, k: K, issues: statements.map(s => s.issue)},
-  {reach, listeners, reply: options.reply === 'yes', movement: options.movement === 'yes', beta, seed});
-
-const perRound = PARAMETERS.people, total = rounds * perRound;
-const output = {listeners: options.listeners, reach: listeners === 'all' ? null : reach, reply: options.reply, movement: options.movement,
-  catalog: options.catalog, beta, seed, rounds, snapshots: {}};
-
-// Cascades: an utterance is a child of the last utterance that its speaker rejected, if it replies to it.
-const parent = new Int32Array(total).fill(-1), root = new Int32Array(total);
-const heard = new Array(Math.ceil(rounds / 100) * 2).fill(0);   // hearings and rejections in each block of 100 rounds
-const details = [], trail = [], first = [];
-let opposed = 0;
-for (let r = 0; r <= rounds; r++) {
-  if (snapshots.has(r)) output.snapshots[r] = model.people.map(q => ({x: +q.x.toFixed(4), y: +q.y.toFixed(4), m: [...q.memory]}));
-  if (r === rounds) break;
-  for (let u = 0; u < perRound; u++) {
-    const t = r * perRound + u, utterance = model.utter((listener, statement, react) => {
-      const watched = log !== null || listener.id === person, cosine = watched ? model.cosine(listener, statement) : 0, knew = listener.knows[statement];
-      const accepted = react();
-      if (!accepted) listener.source = t;
-      const block = Math.floor(r / 100) * 2;
-      heard[block]++; if (!accepted) heard[block + 1]++;
-      const outcome = accepted ? (knew ? 2 : 1) : 0;   // 0 rejected, 1 accepted and new, 2 accepted and already known
-      if (log !== null) log.push([listener.id, +cosine.toFixed(4), outcome]);
-      if (listener.id === person) trail.push([t, statement, +cosine.toFixed(4), outcome]);
-    });
-    const source = utterance.speaker.source ?? -1;
-    utterance.speaker.source = -1;
-    if (utterance.replyTo !== null && source >= 0) { parent[t] = source; root[t] = root[source]; } else root[t] = t;
-    if (utterance.replyTo !== null && model.similarity[utterance.statement * N + utterance.replyTo] < 0) opposed++;
-    if (r < Number(options.first)) first.push(utterance.speaker.id, utterance.statement, parent[t]);
-    const log = detail.has(r) ? [] : null;
-    utterance.deliver();
-    if (log !== null) details.push({utterance: t, speaker: utterance.speaker.id, statement: utterance.statement, parent: parent[t], listeners: log});
+function catalog(name) {
+  if (catalogs.has(name)) return catalogs.get(name);
+  const issues = JSON.parse(readFileSync(join(DATA, 'statements.json'), 'utf8')).map(s => s.issue);
+  const raw = readFileSync(join(DATA, name === 'neutral' ? 'neutral.f64' : 'scores.f64'));
+  const vectors = new Float64Array(raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.length));
+  const n = issues.length, k = vectors.length / n, mean = new Float64Array(k);
+  if (n > 65535 || n < PARAMETERS.memory || !Number.isInteger(k)) throw new Error('Invalid catalog size');
+  // Preserve the reference order, including division *before* accumulation.
+  if (name === 'usual') {
+    for (let i = 0; i < n; i++) for (let d = 0; d < k; d++) mean[d] += vectors[i * k + d] / n;
   }
+  for (let i = 0; i < n; i++) {
+    let norm = 0;
+    for (let d = 0; d < k; d++) {
+      const v = vectors[i * k + d] -= mean[d];
+      norm += v * v;
+    }
+    if (!(norm > 0 && Number.isFinite(norm))) throw new Error(`Invalid statement ${i}`);
+    const length = Math.sqrt(norm);
+    for (let d = 0; d < k; d++) vectors[i * k + d] /= length;
+  }
+  const result = {k, vectors, issues};
+  catalogs.set(name, result);
+  return result;
 }
 
-// Cascade sizes of the utterances from round 1,000 on.
-if (rounds > 1000) {
-  const size = new Int32Array(total);
-  for (let t = 0; t < total; t++) size[root[t]]++;
-  const sizes = {}; let replies = 0;
-  for (let t = 1000 * perRound; t < total; t++) if (parent[t] < 0) sizes[size[t]] = (sizes[size[t]] ?? 0) + 1; else replies++;
-  output.cascade = {utterances: total - 1000 * perRound, replies, sizes};
+export function parseOptions(args) {
+  const o = {...defaults};
+  for (let i = 0; i < args.length; i += 2) {
+    const key = args[i].slice(2);
+    if (!args[i].startsWith('--') || !Object.hasOwn(o, key) || i + 1 >= args.length) throw new Error(`Invalid option: ${args[i]}`);
+    o[key] = args[i + 1];
+  }
+  for (const key of ['reply', 'movement', 'skip-existing']) {
+    if (!['yes', 'no'].includes(o[key])) throw new Error(`--${key} must be yes or no`);
+  }
+  if (!['usual', 'neutral'].includes(o.catalog)) throw new Error('--catalog must be usual or neutral');
+  if (o.listeners !== 'all' && !/^\d+$/.test(o.listeners)) throw new Error('Invalid --listeners');
+  for (const key of ['seed', 'rounds', 'first', 'person']) {
+    if (!o[key].trim() || !Number.isSafeInteger(Number(o[key]))) throw new Error(`Invalid --${key}`);
+    o[key] = Number(o[key]);
+  }
+  if (o.rounds < 0 || o.rounds * PARAMETERS.people > 0x7fffffff) throw new Error('Invalid --rounds');
+  if (o.first < 0) throw new Error('Invalid --first');
+  if (o.person < -1 || o.person >= PARAMETERS.people) throw new Error('Invalid --person');
+  o.reach = Number(o.reach);
+  o.beta = o.beta === '' ? null : Number(o.beta);
+  if (!Number.isFinite(o.reach) || o.reach < 0) throw new Error('Invalid --reach');
+  if (o.beta !== null && !Number.isFinite(o.beta)) throw new Error('Invalid --beta');
+  for (const key of ['snapshots', 'detail']) {
+    const values = o[key] === '' && key === 'detail' ? [] : o[key].split(',');
+    if (values.some(v => !/^\d+$/.test(v))) throw new Error(`Invalid --${key}`);
+    o[key] = new Set(values.map(Number));
+  }
+  if (!o.out) throw new Error('Invalid --out');
+  o.out = resolve(o.out);
+  return o;
 }
-output.stats = model.stats;
-output.opposedReplies = model.stats.replies ? opposed / model.stats.replies : null;
-output.heard = heard;
-if (details.length) output.details = details;
-if (person >= 0) output.trail = trail;
-if (first.length) output.first = first;
 
-mkdirSync(options.out, {recursive: true});
-writeFileSync(file + '.tmp', gzipSync(JSON.stringify(output)));
-renameSync(file + '.tmp', file);
-console.log(`ok ${options.out}/${name} ${((Date.now() - start) / 1000).toFixed(0)} s`);
+export function filename(o) {
+  const name = [o.listeners === 'all' ? 'all' : `R${o.reach}`, o.reply === 'yes' ? 'reply' : 'noreply',
+    o.listeners !== 'all' && Number(o.listeners) !== 20 ? `L${Number(o.listeners)}` : '',
+    o.movement === 'yes' ? '' : 'still', o.beta === null ? '' : `beta${o.beta}`, `s${o.seed}`];
+  return join(o.out, `${name.filter(Boolean).join('_')}.json.gz`);
+}
+
+function metadata(o) {
+  const {listeners, reply, movement, catalog, beta, seed, rounds} = o;
+  return {listeners, reach: listeners === 'all' ? null : o.reach, reply, movement, catalog, beta, seed, rounds};
+}
+
+function simulate(o) {
+  const model = new Model(catalog(o.catalog), {
+    seed: o.seed, reach: o.reach, beta: o.beta, reply: o.reply === 'yes', movement: o.movement === 'yes',
+    listeners: o.listeners === 'all' ? 'all' : Number(o.listeners),
+  });
+  const output = {...metadata(o), snapshots: {}};
+  const heard = new Array(Math.ceil(o.rounds / 100) * 2).fill(0);
+  const sizes = new Uint32Array(Math.max(0, o.rounds * perRound - cascadeStart));
+  const details = [], first = [], trail = [];
+  let lateReplies = 0;
+  for (let r = 0; r <= o.rounds; r++) {
+    if (o.snapshots.has(r)) output.snapshots[r] = model.snapshot();
+    if (r === o.rounds) break;
+    const block = Math.floor(r / 100) * 2, detailed = o.detail.has(r);
+    for (let u = 0; u < perRound; u++) {
+      const t = r * perRound + u;
+      const {speaker, statement, replyTo} = model.utter();
+      const parent = replyTo === null ? -1 : speaker.source;
+      speaker.source = -1;
+      // Only roots from round 1,000 on contribute sizes. Later replies to older
+      // cascades count as replies but do not create new roots.
+      const root = parent < 0 ? t : speaker.root;
+      if (root >= cascadeStart) sizes[root - cascadeStart]++;
+      if (t >= cascadeStart && parent >= 0) lateReplies++;
+      if (r < o.first) first.push(speaker.id, statement, parent);
+      const log = detailed ? [] : null;
+      const count = model.drawAudience(speaker.id);
+      heard[block] += count;
+      for (let i = 0; i < count; i++) {
+        const p = model.people[model.ids[i]], watched = detailed || p.id === o.person;
+        const c = watched ? model.cosine(p, statement) : 0, knew = p.knows[statement];
+        const ok = model.listen(p, statement, speaker);
+        if (!ok) {
+          p.source = t; p.root = root;
+          heard[block + 1]++;
+        }
+        if (watched) {
+          const outcome = ok ? (knew ? 2 : 1) : 0, cosine = +c.toFixed(4);
+          if (log) log.push([p.id, cosine, outcome]);
+          if (p.id === o.person) trail.push([t, statement, cosine, outcome]);
+        }
+      }
+      if (log) details.push({utterance: t, speaker: speaker.id, statement, parent, listeners: log});
+    }
+  }
+  if (sizes.length) {
+    const histogram = {};
+    for (const n of sizes) if (n) histogram[n] = (histogram[n] ?? 0) + 1;
+    output.cascade = {utterances: sizes.length, replies: lateReplies, sizes: histogram};
+  }
+  output.stats = model.stats;
+  output.opposedReplies = model.stats.replies ? model.opposed / model.stats.replies : null;
+  output.heard = heard;
+  if (details.length) output.details = details;
+  if (o.person >= 0) output.trail = trail;
+  if (first.length) output.first = first;
+  return output;
+}
+
+// A filename alone cannot distinguish the two catalogs, round counts or logs.
+// Read the gzip to its end (CRC) before treating it as a completed simulation.
+function checkExisting(file, o) {
+  const raw = readFileSync(file);
+  let d;
+  try { d = JSON.parse(gunzipSync(raw)); }
+  catch (cause) { throw new Error(`Invalid gzip/JSON: ${file}`, {cause}); }
+  const people = PARAMETERS.people, snaps = [...o.snapshots].filter(r => r <= o.rounds);
+  const logged = [...o.detail].filter(r => r < o.rounds);
+  // The former narrative logged only utterances 0..399. The example also
+  // uses 421. Accept this one upgrade only if all preexisting data agree.
+  const legacy = o.seed === 40203 && o.reach === 20 && o.reply === 'yes' && o.person === 218 &&
+    o.first === 200 && logged.length === 2 && o.detail.has(0) && o.detail.has(1) &&
+    d.details?.length === people && d.details.every((entry, i) => entry.utterance === i);
+  if (Object.entries(metadata(o)).some(([key, v]) => d[key] !== v) ||
+      d.stats?.messages !== o.rounds * people || d.heard?.length !== Math.ceil(o.rounds / 100) * 2 ||
+      Object.keys(d.snapshots ?? {}).length !== snaps.length || snaps.some(r => d.snapshots[r]?.length !== people) ||
+      (!legacy && (d.details?.length ?? 0) !== logged.length * people) ||
+      d.details?.some(e => !o.detail.has(Math.floor(e.utterance / people))) ||
+      (d.first?.length ?? 0) !== Math.min(o.first, o.rounds) * people * 3 ||
+      Array.isArray(d.trail) !== (o.person >= 0) || Boolean(d.cascade) !== (o.rounds > 1000)) {
+    throw new Error(`Incompatible run: ${file}. Choose a different --out.`);
+  }
+  return legacy ? d : null;
+}
+
+export function run(o) {
+  const file = filename(o), tmp = `${file}.${process.pid}.${threadId}.tmp`;
+  const start = performance.now();
+  let legacy = null;
+  if (o['skip-existing'] === 'yes' && existsSync(file)) {
+    legacy = checkExisting(file, o);
+    if (!legacy) return {file, status: 'skipped', seconds: (performance.now() - start) / 1000};
+  }
+  const result = simulate(o);
+  if (legacy) {
+    const previous = {...result, details: result.details.slice(0, perRound)};
+    if (JSON.stringify(previous) !== JSON.stringify(legacy)) throw new Error(`Cannot safely extend ${file}`);
+  }
+  mkdirSync(o.out, {recursive: true});
+  try {
+    writeFileSync(tmp, gzipSync(JSON.stringify(result)));
+    renameSync(tmp, file);
+  } catch (error) {
+    rmSync(tmp, {force: true});
+    throw error;
+  }
+  return {file, status: legacy ? 'extended' : 'ran', seconds: (performance.now() - start) / 1000};
+}
+
+if (process.argv[1] === import.meta.filename) {
+  const {file, status, seconds} = run(parseOptions(process.argv.slice(2)));
+  if (status !== 'skipped') console.log(`ok ${file} ${seconds.toFixed(2)} s`);
+}
