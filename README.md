@@ -1,8 +1,8 @@
 # Polarization without puppeteers
 
 Code, data, and results of the article *Polarization without puppeteers: counterpoint, reach, and the persistence of
-division*, by Rodrigo da Silva Guerra (Universidade Federal do Rio Grande, ORCID
-[0000-0003-4011-0901](https://orcid.org/0000-0003-4011-0901)).
+division*, by Gabriel Rocha de Souza and Rodrigo da Silva Guerra (Universidade Federal do Rio Grande; ORCID of the second
+author: [0000-0003-4011-0901](https://orcid.org/0000-0003-4011-0901)).
 
 ## Contents
 
