@@ -1,0 +1,8333 @@
+{
+  "final_by_grid": {
+    "main/1": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 16,
+          "yes_only": 0,
+          "no_only": 16,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            10.095202349473716,
+            24.420444558894413
+          ],
+          "difference": -0.16,
+          "conservative_ci": [
+            -0.25955444798536204,
+            -0.044069958041501565
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 23,
+            "n_strict": 16,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 4
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 20,
+          "yes_only": 0,
+          "no_only": 20,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            13.33659225590988,
+            28.883096192650235
+          ],
+          "difference": -0.2,
+          "conservative_ci": [
+            -0.30515148937179654,
+            -0.07522804953769635
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 28,
+            "n_strict": 20,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 79
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 29,
+          "yes_only": 0,
+          "no_only": 29,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            21.014706973984147,
+            38.539074940007936
+          ],
+          "difference": -0.29,
+          "conservative_ci": [
+            -0.4032568195864549,
+            -0.1500281774892522
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 42,
+            "n_strict": 29,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 381
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 20,
+          "yes_only": 0,
+          "no_only": 20,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            13.33659225590988,
+            28.883096192650235
+          ],
+          "difference": -0.2,
+          "conservative_ci": [
+            -0.30515148937179654,
+            -0.07522804953769635
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 36,
+            "n_strict": 20,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 5
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 24,
+          "yes_only": 0,
+          "no_only": 24,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            16.691211265459966,
+            33.23251872329213
+          ],
+          "difference": -0.24,
+          "conservative_ci": [
+            -0.3494283773846575,
+            -0.10777260133574762
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 41,
+            "n_strict": 24,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 66
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 33,
+          "yes_only": 0,
+          "no_only": 33,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            24.56298379389545,
+            42.69483966028862
+          ],
+          "difference": -0.33,
+          "conservative_ci": [
+            -0.44527650497767485,
+            -0.18490525795780088
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 53,
+            "n_strict": 33,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 325
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 31,
+          "yes_only": 0,
+          "no_only": 31,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            22.779563206132377,
+            40.62623947795569
+          ],
+          "difference": -0.31,
+          "conservative_ci": [
+            -0.4243748957568862,
+            -0.16735589382625993
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 58,
+            "n_strict": 31,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 13
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 34,
+          "yes_only": 0,
+          "no_only": 34,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            25.461379497543003,
+            43.722454341689065
+          ],
+          "difference": -0.34,
+          "conservative_ci": [
+            -0.45564933263840074,
+            -0.1937595736814942
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 61,
+            "n_strict": 34,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 57
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 100,
+          "yes_only": 0,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "difference": 0.0,
+          "conservative_ci": [
+            -0.04287403023843849,
+            0.04287403023843849
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 39,
+          "yes_only": 0,
+          "no_only": 39,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            30.016721931970203,
+            48.797163832501845
+          ],
+          "difference": -0.39,
+          "conservative_ci": [
+            -0.5067739767950171,
+            -0.23878351495118721
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 69,
+            "n_strict": 39,
+            "discordant_persons_strict": 2,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 192
+          }
+        ]
+      }
+    },
+    "main/2": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 8,
+          "yes_only": 0,
+          "no_only": 8,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            4.1092969485810915,
+            14.998266879403072
+          ],
+          "difference": -0.08,
+          "conservative_ci": [
+            -0.1625520495213478,
+            0.01198083716522226
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 1,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 18,
+            "n_strict": 8,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 9
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 11,
+          "yes_only": 0,
+          "no_only": 11,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            6.254131955225126,
+            18.631463027903024
+          ],
+          "difference": -0.11,
+          "conservative_ci": [
+            -0.20009811213068682,
+            -0.0077536218970033766
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 1,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 23,
+            "n_strict": 11,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 50
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 18,
+          "yes_only": 2,
+          "no_only": 18,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            11.700131654251038,
+            26.667536024213085
+          ],
+          "difference": -0.16,
+          "conservative_ci": [
+            -0.28085878845211565,
+            -0.02355319993083256
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 5,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 46
+          },
+          {
+            "n_two": 46,
+            "n_strict": 18,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 321
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 9,
+          "yes_only": 0,
+          "no_only": 9,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            4.807199516388487,
+            16.226374696643667
+          ],
+          "difference": -0.09,
+          "conservative_ci": [
+            -0.17526763774088921,
+            0.005626697731172359
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 1,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 23,
+            "n_strict": 9,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 12,
+          "yes_only": 0,
+          "no_only": 12,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.12,
+          "conservative_ci": [
+            -0.2122584801707068,
+            -0.014725054863676312
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 1,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 29,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 42
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 99,
+          "yes_only": 1,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            94.55124752390654,
+            99.82326134344525
+          ],
+          "difference": 0.01,
+          "conservative_ci": [
+            -0.04274825032732565,
+            0.06211922021093344
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 3,
+          "no": 18,
+          "yes_only": 3,
+          "no_only": 18,
+          "yes_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "no_wilson_percent": [
+            11.700131654251038,
+            26.667536024213085
+          ],
+          "difference": -0.15,
+          "conservative_ci": [
+            -0.27775924630898485,
+            -0.008167210139524775
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 1,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 8,
+            "n_strict": 3,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 70
+          },
+          {
+            "n_two": 50,
+            "n_strict": 18,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 285
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 98,
+          "yes_only": 2,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            92.99868370580063,
+            99.44981477650317
+          ],
+          "difference": 0.02,
+          "conservative_ci": [
+            -0.041195962724905895,
+            0.07877547354575717
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 14,
+          "yes_only": 0,
+          "no_only": 12,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            8.526265754464905,
+            22.137360383807238
+          ],
+          "difference": -0.12,
+          "conservative_ci": [
+            -0.2122584801707068,
+            -0.014725054863676312
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 2,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 5,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 33,
+            "n_strict": 14,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 98,
+          "yes_only": 2,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            92.99868370580063,
+            99.44981477650317
+          ],
+          "difference": 0.02,
+          "conservative_ci": [
+            -0.041195962724905895,
+            0.07877547354575717
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 19,
+          "yes_only": 0,
+          "no_only": 17,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            12.514653992704261,
+            27.779024070807857
+          ],
+          "difference": -0.17,
+          "conservative_ci": [
+            -0.2710945490242422,
+            -0.05171042301977994
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 2,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 5,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 41,
+            "n_strict": 19,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 68
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 98,
+          "yes_only": 2,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            92.99868370580063,
+            99.44981477650317
+          ],
+          "difference": 0.02,
+          "conservative_ci": [
+            -0.041195962724905895,
+            0.07877547354575717
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 7,
+          "no": 21,
+          "yes_only": 4,
+          "no_only": 18,
+          "yes_wilson_percent": [
+            3.4318824364064096,
+            13.749671006529757
+          ],
+          "no_wilson_percent": [
+            14.165549531645787,
+            29.98014930196232
+          ],
+          "difference": -0.14,
+          "conservative_ci": [
+            -0.2736406175614233,
+            0.006418936637340403
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 2,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 20,
+            "n_strict": 7,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 144
+          },
+          {
+            "n_two": 56,
+            "n_strict": 21,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 132
+          }
+        ]
+      }
+    },
+    "main/3": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 93,
+          "yes_only": 7,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            86.25032899347025,
+            96.5681175635936
+          ],
+          "difference": 0.07,
+          "conservative_ci": [
+            -0.018060429592530475,
+            0.1495950624430731
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 12,
+          "yes_only": 0,
+          "no_only": 12,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.12,
+          "conservative_ci": [
+            -0.2122584801707068,
+            -0.014725054863676312
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 6,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 43,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 18
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 92,
+          "yes_only": 8,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            85.00173312059694,
+            95.89070305141891
+          ],
+          "difference": 0.08,
+          "conservative_ci": [
+            -0.01198083716522226,
+            0.1625520495213478
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 12,
+          "yes_only": 0,
+          "no_only": 12,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.12,
+          "conservative_ci": [
+            -0.2122584801707068,
+            -0.014725054863676312
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 6,
+            "partial": 2,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 51,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 18
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 84,
+          "yes_only": 16,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            75.57955544110557,
+            89.90479765052628
+          ],
+          "difference": 0.16,
+          "conservative_ci": [
+            0.044069958041501565,
+            0.25955444798536204
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 15,
+          "yes_only": 0,
+          "no_only": 15,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            9.305903191162297,
+            23.283733332157837
+          ],
+          "difference": -0.15,
+          "conservative_ci": [
+            -0.24790959540099286,
+            -0.036541120277005894
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 6,
+            "partial": 10,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 1,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 60,
+            "n_strict": 15,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 90
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 92,
+          "yes_only": 8,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            85.00173312059694,
+            95.89070305141891
+          ],
+          "difference": 0.08,
+          "conservative_ci": [
+            -0.01198083716522226,
+            0.1625520495213478
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 14,
+          "yes_only": 0,
+          "no_only": 14,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            8.526265754464905,
+            22.137360383807238
+          ],
+          "difference": -0.14,
+          "conservative_ci": [
+            -0.23615191411325476,
+            -0.02913310670693129
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 7,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 55,
+            "n_strict": 14,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 14
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 90,
+          "yes_only": 10,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            82.56326956323346,
+            94.4771458386864
+          ],
+          "difference": 0.1,
+          "conservative_ci": [
+            0.0009616927198602479,
+            0.187774540573103
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 14,
+          "yes_only": 0,
+          "no_only": 14,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            8.526265754464905,
+            22.137360383807238
+          ],
+          "difference": -0.14,
+          "conservative_ci": [
+            -0.23615191411325476,
+            -0.02913310670693129
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 7,
+            "partial": 3,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 59,
+            "n_strict": 14,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 14
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 82,
+          "yes_only": 18,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            73.33246397578691,
+            88.29986834574896
+          ],
+          "difference": 0.18,
+          "conservative_ci": [
+            0.05945464323815124,
+            0.28253685596564826
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 16,
+          "yes_only": 2,
+          "no_only": 16,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            10.095202349473716,
+            24.420444558894413
+          ],
+          "difference": -0.14,
+          "conservative_ci": [
+            -0.2578763804718294,
+            -0.008168514734182883
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 7,
+            "partial": 11,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 3,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 65
+          },
+          {
+            "n_two": 60,
+            "n_strict": 16,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 61
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 91,
+          "yes_only": 9,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            83.77362530335634,
+            95.1928004836115
+          ],
+          "difference": 0.09,
+          "conservative_ci": [
+            -0.005626697731172359,
+            0.17526763774088921
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 16,
+          "yes_only": 0,
+          "no_only": 16,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            10.095202349473716,
+            24.420444558894413
+          ],
+          "difference": -0.16,
+          "conservative_ci": [
+            -0.25955444798536204,
+            -0.044069958041501565
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 8,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 64,
+            "n_strict": 16,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 14
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 87,
+          "yes_only": 13,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            79.01947810519012,
+            92.24290614158575
+          ],
+          "difference": 0.13,
+          "conservative_ci": [
+            0.021856768592452856,
+            0.22427194219355495
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 0,
+          "no": 16,
+          "yes_only": 0,
+          "no_only": 16,
+          "yes_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "no_wilson_percent": [
+            10.095202349473716,
+            24.420444558894413
+          ],
+          "difference": -0.16,
+          "conservative_ci": [
+            -0.25955444798536204,
+            -0.044069958041501565
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 8,
+            "partial": 5,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 63,
+            "n_strict": 16,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 14
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 80,
+          "yes_only": 20,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            71.11690380734977,
+            86.66340774409012
+          ],
+          "difference": 0.2,
+          "conservative_ci": [
+            0.07522804953769635,
+            0.30515148937179654
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 3,
+          "no": 18,
+          "yes_only": 3,
+          "no_only": 18,
+          "yes_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "no_wilson_percent": [
+            11.700131654251038,
+            26.667536024213085
+          ],
+          "difference": -0.15,
+          "conservative_ci": [
+            -0.27775924630898485,
+            -0.008167210139524775
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 8,
+            "partial": 12,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 7,
+            "n_strict": 3,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 91
+          },
+          {
+            "n_two": 66,
+            "n_strict": 18,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 61
+          }
+        ]
+      }
+    },
+    "main/5": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 48,
+          "yes_only": 52,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            38.46438432008055,
+            57.683594909823455
+          ],
+          "difference": 0.52,
+          "conservative_ci": [
+            0.36122676153852123,
+            0.6343681027338961
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 9,
+          "yes_only": 2,
+          "no_only": 9,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            4.807199516388487,
+            16.226374696643667
+          ],
+          "difference": -0.07,
+          "conservative_ci": [
+            -0.1735895702273566,
+            0.04152814103849104
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 44,
+            "partial": 8,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 2,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 34,
+            "n_strict": 9,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 47,
+          "yes_only": 53,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            37.51065198210374,
+            56.71131686275227
+          ],
+          "difference": 0.53,
+          "conservative_ci": [
+            0.3709527568453052,
+            0.643876436903735
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 10,
+          "yes_only": 2,
+          "no_only": 10,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            5.522854161313613,
+            17.43673043676654
+          ],
+          "difference": -0.08,
+          "conservative_ci": [
+            -0.1860964730595704,
+            0.034939750587458435
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 44,
+            "partial": 9,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 2,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 34,
+            "n_strict": 10,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 10
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 36,
+          "yes_only": 64,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            27.27107459049014,
+            45.76478001883791
+          ],
+          "difference": 0.64,
+          "conservative_ci": [
+            0.48088153935607436,
+            0.745504382944871
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 3,
+          "no": 12,
+          "yes_only": 3,
+          "no_only": 12,
+          "yes_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.09,
+          "conservative_ci": [
+            -0.2074808705140434,
+            0.036562378234950156
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 44,
+            "partial": 20,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 3,
+            "n_strict": 3,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 21
+          },
+          {
+            "n_two": 31,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 54
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 47,
+          "yes_only": 53,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            37.51065198210374,
+            56.71131686275227
+          ],
+          "difference": 0.53,
+          "conservative_ci": [
+            0.3709527568453052,
+            0.643876436903735
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 2,
+          "no": 9,
+          "yes_only": 2,
+          "no_only": 9,
+          "yes_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "no_wilson_percent": [
+            4.807199516388487,
+            16.226374696643667
+          ],
+          "difference": -0.07,
+          "conservative_ci": [
+            -0.1735895702273566,
+            0.04152814103849104
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 46,
+            "partial": 7,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 2,
+            "n_strict": 2,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 35,
+            "n_strict": 9,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 46,
+          "yes_only": 54,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            36.56064385333187,
+            55.73531460647615
+          ],
+          "difference": 0.54,
+          "conservative_ci": [
+            0.38072239411920006,
+            0.6533409870140575
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 3,
+          "no": 10,
+          "yes_only": 3,
+          "no_only": 10,
+          "yes_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "no_wilson_percent": [
+            5.522854161313613,
+            17.43673043676654
+          ],
+          "difference": -0.07,
+          "conservative_ci": [
+            -0.1829969309164396,
+            0.05032574037876622
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 46,
+            "partial": 8,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 3,
+            "n_strict": 3,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 18
+          },
+          {
+            "n_two": 35,
+            "n_strict": 10,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 10
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 36,
+          "yes_only": 64,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            27.27107459049014,
+            45.76478001883791
+          ],
+          "difference": 0.64,
+          "conservative_ci": [
+            0.48088153935607436,
+            0.745504382944871
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 5,
+          "no": 12,
+          "yes_only": 4,
+          "no_only": 11,
+          "yes_wilson_percent": [
+            2.154336145631356,
+            11.175196527208817
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.07,
+          "conservative_ci": [
+            -0.19120187372646186,
+            0.05811995797848827
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 46,
+            "partial": 18,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 5,
+            "n_strict": 5,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 71
+          },
+          {
+            "n_two": 32,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 54
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 44,
+          "yes_only": 56,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            34.67186540096833,
+            53.7720722887437
+          ],
+          "difference": 0.56,
+          "conservative_ci": [
+            0.40039327893019383,
+            0.6721378550294672
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 6,
+          "no": 9,
+          "yes_only": 5,
+          "no_only": 8,
+          "yes_wilson_percent": [
+            2.778574526665662,
+            12.476968531222507
+          ],
+          "no_wilson_percent": [
+            4.807199516388487,
+            16.226374696643667
+          ],
+          "difference": -0.03,
+          "conservative_ci": [
+            -0.14883295255066115,
+            0.09187321576579649
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 49,
+            "partial": 7,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 6,
+            "n_strict": 6,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 36,
+            "n_strict": 9,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 43,
+          "yes_only": 57,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            33.733139000528375,
+            52.784788304135645
+          ],
+          "difference": 0.57,
+          "conservative_ci": [
+            0.4102950032524543,
+            0.6814695952251587
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 6,
+          "no": 10,
+          "yes_only": 5,
+          "no_only": 9,
+          "yes_wilson_percent": [
+            2.778574526665662,
+            12.476968531222507
+          ],
+          "no_wilson_percent": [
+            5.522854161313613,
+            17.43673043676654
+          ],
+          "difference": -0.04,
+          "conservative_ci": [
+            -0.16154854077020256,
+            0.0855190763317466
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 49,
+            "partial": 8,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 6,
+            "n_strict": 6,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 36,
+            "n_strict": 10,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 10
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 34,
+          "yes_only": 66,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            25.461379497543003,
+            43.722454341689065
+          ],
+          "difference": 0.66,
+          "conservative_ci": [
+            0.5014766371231607,
+            0.7633663960800672
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 7,
+          "no": 12,
+          "yes_only": 6,
+          "no_only": 11,
+          "yes_wilson_percent": [
+            3.4318824364064096,
+            13.749671006529757
+          ],
+          "no_wilson_percent": [
+            6.999337365267776,
+            19.812268002908368
+          ],
+          "difference": -0.05,
+          "conservative_ci": [
+            -0.18103493083192615,
+            0.08572554027633669
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 49,
+            "partial": 17,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 7,
+            "n_strict": 7,
+            "discordant_persons_strict": 1,
+            "strict_runs_any_discordance": 1,
+            "unassigned_strict": 24
+          },
+          {
+            "n_two": 31,
+            "n_strict": 12,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 54
+          }
+        ]
+      }
+    },
+    "main/7": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 5,
+          "yes_only": 95,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            2.154336145631356,
+            11.175196527208817
+          ],
+          "difference": 0.95,
+          "conservative_ci": [
+            0.8343595609225487,
+            0.9862809030293134
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 19,
+          "no": 1,
+          "yes_only": 19,
+          "no_only": 1,
+          "yes_wilson_percent": [
+            12.514653992704261,
+            27.779024070807857
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.18,
+          "conservative_ci": [
+            0.04805063266580975,
+            0.2937616292855287
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 91,
+            "partial": 4,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 19,
+            "n_strict": 19,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 7
+          },
+          {
+            "n_two": 5,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 4,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            1.5663050551848017,
+            9.837217232607372
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 19,
+          "no": 1,
+          "yes_only": 19,
+          "no_only": 1,
+          "yes_wilson_percent": [
+            12.514653992704261,
+            27.779024070807857
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.18,
+          "conservative_ci": [
+            0.04805063266580975,
+            0.2937616292855287
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 91,
+            "partial": 5,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 19,
+            "n_strict": 19,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 7
+          },
+          {
+            "n_two": 4,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 2,
+          "yes_only": 98,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "difference": 0.98,
+          "conservative_ci": [
+            0.8783504962158043,
+            0.9983219324864674
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 20,
+          "no": 1,
+          "yes_only": 20,
+          "no_only": 1,
+          "yes_wilson_percent": [
+            13.33659225590988,
+            28.883096192650235
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.19,
+          "conservative_ci": [
+            0.055982859565201396,
+            0.3050257094606837
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 91,
+            "partial": 7,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 20,
+            "n_strict": 20,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 30
+          },
+          {
+            "n_two": 2,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 4,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            1.5663050551848017,
+            9.837217232607372
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 25,
+          "no": 1,
+          "yes_only": 25,
+          "no_only": 1,
+          "yes_wilson_percent": [
+            17.54509400372426,
+            34.30464637007583
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.24,
+          "conservative_ci": [
+            0.09684824940487696,
+            0.3601943444757729
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 4,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 25,
+            "n_strict": 25,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 2
+          },
+          {
+            "n_two": 4,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 3,
+          "yes_only": 97,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "difference": 0.97,
+          "conservative_ci": [
+            0.8629645064244965,
+            0.9952223903433366
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 26,
+          "no": 1,
+          "yes_only": 25,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            18.40457812698646,
+            35.37117263186163
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.25,
+          "conservative_ci": [
+            0.1160934393773719,
+            0.36032012438688577
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 5,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 26,
+            "n_strict": 26,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 15
+          },
+          {
+            "n_two": 3,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 2,
+          "yes_only": 98,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "difference": 0.98,
+          "conservative_ci": [
+            0.8783504962158043,
+            0.9983219324864674
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 27,
+          "no": 1,
+          "yes_only": 26,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            19.269460917664823,
+            36.43230022623127
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.26,
+          "conservative_ci": [
+            0.12448187665270852,
+            0.37114659335572003
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 6,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 27,
+            "n_strict": 27,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 38
+          },
+          {
+            "n_two": 2,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 4,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            1.5663050551848017,
+            9.837217232607372
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 31,
+          "no": 1,
+          "yes_only": 31,
+          "no_only": 1,
+          "yes_wilson_percent": [
+            22.779563206132377,
+            40.62623947795569
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.3,
+          "conservative_ci": [
+            0.14811070385376499,
+            0.42424911584577335
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 4,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 31,
+            "n_strict": 31,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 4,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 3,
+          "yes_only": 97,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            1.0254338223414816,
+            8.452078080402698
+          ],
+          "difference": 0.97,
+          "conservative_ci": [
+            0.8629645064244965,
+            0.9952223903433366
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 32,
+          "no": 1,
+          "yes_only": 31,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            23.669010815456883,
+            41.66280225367919
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.31,
+          "conservative_ci": [
+            0.16735589382625993,
+            0.4243748957568862
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 5,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 32,
+            "n_strict": 32,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 13
+          },
+          {
+            "n_two": 3,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 2,
+          "yes_only": 98,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.5501852234968185,
+            7.001316294199365
+          ],
+          "difference": 0.98,
+          "conservative_ci": [
+            0.8783504962158043,
+            0.9983219324864674
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 32,
+          "no": 1,
+          "yes_only": 31,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            23.669010815456883,
+            41.66280225367919
+          ],
+          "no_wilson_percent": [
+            0.17673865655472645,
+            5.4487524760934605
+          ],
+          "difference": 0.31,
+          "conservative_ci": [
+            0.16735589382625993,
+            0.4243748957568862
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 92,
+            "partial": 6,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 32,
+            "n_strict": 32,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 13
+          },
+          {
+            "n_two": 2,
+            "n_strict": 1,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      }
+    },
+    "main/10": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 71,
+          "no": 0,
+          "yes_only": 71,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            61.460925059992064,
+            78.98529302601585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.71,
+          "conservative_ci": [
+            0.5538691501751067,
+            0.8070977922723093
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 71,
+            "n_strict": 71,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 3
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 71,
+          "no": 0,
+          "yes_only": 71,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            61.460925059992064,
+            78.98529302601585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.71,
+          "conservative_ci": [
+            0.5538691501751067,
+            0.8070977922723093
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 71,
+            "n_strict": 71,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 3
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 71,
+          "no": 0,
+          "yes_only": 71,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            61.460925059992064,
+            78.98529302601585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.71,
+          "conservative_ci": [
+            0.5538691501751067,
+            0.8070977922723093
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 72,
+            "n_strict": 71,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 3
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 73,
+          "no": 0,
+          "yes_only": 73,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            63.56769977376872,
+            80.73053908233518
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.73,
+          "conservative_ci": [
+            0.5752158248701534,
+            0.824190641553847
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 73,
+            "n_strict": 73,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 73,
+          "no": 0,
+          "yes_only": 73,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            63.56769977376872,
+            80.73053908233518
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.73,
+          "conservative_ci": [
+            0.5752158248701534,
+            0.824190641553847
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 73,
+            "n_strict": 73,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 73,
+          "no": 0,
+          "yes_only": 73,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            63.56769977376872,
+            80.73053908233518
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.73,
+          "conservative_ci": [
+            0.5752158248701534,
+            0.824190641553847
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 74,
+            "n_strict": 73,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 74,
+          "no": 0,
+          "yes_only": 74,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            64.62882736813837,
+            81.59542187301354
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.74,
+          "conservative_ci": [
+            0.5859793764058414,
+            0.832644093108853
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 74,
+            "n_strict": 74,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 74,
+          "no": 0,
+          "yes_only": 74,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            64.62882736813837,
+            81.59542187301354
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.74,
+          "conservative_ci": [
+            0.5859793764058414,
+            0.832644093108853
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 74,
+            "n_strict": 74,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 74,
+          "no": 0,
+          "yes_only": 74,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            64.62882736813837,
+            81.59542187301354
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.74,
+          "conservative_ci": [
+            0.5859793764058414,
+            0.832644093108853
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 99,
+            "partial": 1,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 75,
+            "n_strict": 74,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 1
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      }
+    },
+    "main/20": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 94,
+          "no": 0,
+          "yes_only": 94,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            87.52303146877748,
+            97.22142547333434
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.94,
+          "conservative_ci": [
+            0.8207727773497829,
+            0.9809368187012394
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 94,
+            "n_strict": 94,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 94,
+          "no": 0,
+          "yes_only": 94,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            87.52303146877748,
+            97.22142547333434
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.94,
+          "conservative_ci": [
+            0.8207727773497829,
+            0.9809368187012394
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 94,
+            "n_strict": 94,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 94,
+          "no": 0,
+          "yes_only": 94,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            87.52303146877748,
+            97.22142547333434
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.94,
+          "conservative_ci": [
+            0.8207727773497829,
+            0.9809368187012394
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 94,
+            "n_strict": 94,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 96,
+          "no": 0,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            90.16278276739263,
+            98.4336949448152
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 96,
+            "n_strict": 96,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 96,
+          "no": 0,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            90.16278276739263,
+            98.4336949448152
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 96,
+            "n_strict": 96,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 96,
+          "no": 0,
+          "yes_only": 96,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            90.16278276739263,
+            98.4336949448152
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.96,
+          "conservative_ci": [
+            0.8483783596476313,
+            0.9911037615957751
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 96,
+            "n_strict": 96,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 97,
+          "no": 0,
+          "yes_only": 97,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            91.5479219195973,
+            98.9745661776585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.97,
+          "conservative_ci": [
+            0.8629645064244965,
+            0.9952223903433366
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 97,
+            "n_strict": 97,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 97,
+          "no": 0,
+          "yes_only": 97,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            91.5479219195973,
+            98.9745661776585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.97,
+          "conservative_ci": [
+            0.8629645064244965,
+            0.9952223903433366
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 97,
+            "n_strict": 97,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 97,
+          "no": 0,
+          "yes_only": 97,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            91.5479219195973,
+            98.9745661776585
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.97,
+          "conservative_ci": [
+            0.8629645064244965,
+            0.9952223903433366
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 97,
+            "n_strict": 97,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      }
+    },
+    "neutral/20": {
+      "0.4/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 18,
+          "no": 0,
+          "yes_only": 18,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            11.700131654251038,
+            26.667536024213085
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.18,
+          "conservative_ci": [
+            0.05945464323815124,
+            0.28253685596564826
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 21,
+            "n_strict": 18,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 20
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 19,
+          "no": 0,
+          "yes_only": 19,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            12.514653992704261,
+            27.779024070807857
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.19,
+          "conservative_ci": [
+            0.06729582263830469,
+            0.2938874091966415
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 22,
+            "n_strict": 19,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 32
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.4/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 20,
+          "no": 0,
+          "yes_only": 20,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            13.33659225590988,
+            28.883096192650235
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.2,
+          "conservative_ci": [
+            0.07522804953769635,
+            0.30515148937179654
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 23,
+            "n_strict": 20,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 63
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 25,
+          "no": 0,
+          "yes_only": 25,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            17.54509400372426,
+            34.30464637007583
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.25,
+          "conservative_ci": [
+            0.1160934393773719,
+            0.36032012438688577
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 28,
+            "n_strict": 25,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 16
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 27,
+          "no": 0,
+          "yes_only": 27,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            19.269460917664823,
+            36.43230022623127
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.27,
+          "conservative_ci": [
+            0.1329353282077143,
+            0.3819101448914079
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 30,
+            "n_strict": 27,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 45
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.5/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 28,
+          "no": 0,
+          "yes_only": 28,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            20.13955916759837,
+            37.488212361345724
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.28,
+          "conservative_ci": [
+            0.14145146368587697,
+            0.39261291071159676
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 32,
+            "n_strict": 28,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 76
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.025": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 34,
+          "no": 0,
+          "yes_only": 34,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            25.461379497543003,
+            43.722454341689065
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.34,
+          "conservative_ci": [
+            0.1937595736814942,
+            0.45564933263840074
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 37,
+            "n_strict": 34,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 10
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.05": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 35,
+          "no": 0,
+          "yes_only": 35,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            26.36410465347802,
+            44.74573957080203
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.35,
+          "conservative_ci": [
+            0.20266537213524763,
+            0.465971648908562
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 38,
+            "n_strict": 35,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 22
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      },
+      "0.6/0.1": {
+        "division": {
+          "n": 100,
+          "yes": 100,
+          "no": 0,
+          "yes_only": 100,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            96.30051925239981,
+            99.99999999999999
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 1.0,
+          "conservative_ci": [
+            0.914251939523123,
+            1.0
+          ]
+        },
+        "polarization": {
+          "n": 100,
+          "yes": 37,
+          "no": 0,
+          "yes_only": 37,
+          "no_only": 0,
+          "yes_wilson_percent": [
+            28.18221256950916,
+            46.77965242486689
+          ],
+          "no_wilson_percent": [
+            0.0,
+            3.699480747600191
+          ],
+          "difference": 0.37,
+          "conservative_ci": [
+            0.22062725100623037,
+            0.4864685607091393
+          ]
+        },
+        "coverage": [
+          {
+            "full": 0,
+            "partial": 0,
+            "0": 0
+          },
+          {
+            "full": 100,
+            "partial": 0,
+            "0": 0
+          }
+        ],
+        "partition": [
+          {
+            "n_two": 40,
+            "n_strict": 37,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 83
+          },
+          {
+            "n_two": 0,
+            "n_strict": 0,
+            "discordant_persons_strict": 0,
+            "strict_runs_any_discordance": 0,
+            "unassigned_strict": 0
+          }
+        ]
+      }
+    }
+  },
+  "transitions": {
+    "1/yes": {
+      "all_observed_50_to_3000": 0,
+      "polarized_both_50_3000": 0,
+      "recurs_any": 0
+    },
+    "1/no": {
+      "all_observed_50_to_3000": 7,
+      "polarized_both_50_3000": 24,
+      "recurs_any": 27
+    },
+    "20/yes": {
+      "all_observed_50_to_3000": 93,
+      "polarized_both_50_3000": 94,
+      "recurs_any": 4
+    },
+    "20/no": {
+      "all_observed_50_to_3000": 0,
+      "polarized_both_50_3000": 0,
+      "recurs_any": 0
+    }
+  },
+  "economics": {
+    "freedom": {
+      "n_communities": 96,
+      "n_blocs": 192,
+      "transitions": {
+        "positive → positive": 96,
+        "negative → negative": 96
+      },
+      "world_transitions_blocks_by_size": {
+        "+- → +-": 48,
+        "-+ → -+": 48
+      },
+      "counts": {
+        "changes_legacy": 0,
+        "near_or_exact_initial": 0,
+        "near_or_exact_alternative": 0,
+        "worlds_change_legacy": 0
+      }
+    },
+    "economy": {
+      "n_communities": 96,
+      "n_blocs": 192,
+      "transitions": {
+        "positive → positive": 47,
+        "negative → negative": 109,
+        "near_zero → positive": 4,
+        "near_zero → near_zero": 2,
+        "positive → near_zero": 14,
+        "near_zero → negative": 4,
+        "negative → near_zero": 4,
+        "positive → negative": 6,
+        "negative → positive": 2
+      },
+      "world_transitions_blocks_by_size": {
+        "+- → +-": 38,
+        "-+ → -+": 18,
+        "-- → --": 20,
+        "-+ → --": 12,
+        "-- → +-": 3,
+        "+- → --": 3,
+        "-- → -+": 1,
+        "-+ → ++": 1
+      },
+      "counts": {
+        "changes_legacy": 20,
+        "near_or_exact_initial": 10,
+        "near_or_exact_alternative": 20,
+        "worlds_change_legacy": 20
+      }
+    }
+  },
+  "r9": {
+    "main": {
+      "n": 100,
+      "initial_final": {
+        "LM → OM": 20,
+        "OM → OM": 66,
+        "OM → LR": 3,
+        "OM → LM": 4,
+        "LM → LR": 1,
+        "LM → LM": 6
+      },
+      "fixed_original_axes_residual": [
+        -0.00046412911703781995,
+        -0.005479031033798369
+      ],
+      "spearman_initial_final_original_axes": [
+        0.6216621662166217,
+        0.42999099909990995
+      ]
+    },
+    "neutral": {
+      "n": 100,
+      "initial_final": {
+        "LM → LR": 9,
+        "LR → OR": 7,
+        "OM → LM": 2,
+        "OR → OM": 6,
+        "OR → LR": 6,
+        "LM → LM": 8,
+        "OM → OR": 5,
+        "OR → OR": 16,
+        "OM → OM": 9,
+        "LR → LM": 3,
+        "LR → LR": 13,
+        "LM → OM": 8,
+        "LR → OM": 4,
+        "LM → OR": 1,
+        "OR → LM": 1,
+        "OM → LR": 2
+      },
+      "fixed_original_axes_residual": [
+        1.1930815428110493e-17,
+        1.4805959491914806e-18
+      ],
+      "spearman_initial_final_original_axes": [
+        0.41651365136513646,
+        0.35462346234623465
+      ]
+    }
+  },
+  "cascade": {
+    "1": {
+      "n": 100,
+      "opposed_median": 0.8986902810225315,
+      "singleton_roots_median_fraction": 0.9547874708707123,
+      "singleton_roots_pooled_fraction": 0.9542302291775643,
+      "full_run_reply_share_median": 0.2689370833333333,
+      "full_run_Lq_over_1pLq_median": 0.4195485429539424,
+      "median_per_run_quantiles": {
+        "0.5": 1.0,
+        "0.9": 1.0,
+        "0.95": 1.0,
+        "0.99": 8.0
+      }
+    },
+    "20": {
+      "n": 100,
+      "opposed_median": 0.997379942755505,
+      "singleton_roots_median_fraction": 0.400570313347759,
+      "singleton_roots_pooled_fraction": 0.4037522863805079,
+      "full_run_reply_share_median": 0.907925,
+      "full_run_Lq_over_1pLq_median": 0.9086901521166195,
+      "median_per_run_quantiles": {
+        "0.5": 2.0,
+        "0.9": 23.0,
+        "0.95": 48.5,
+        "0.99": 156.0
+      }
+    }
+  },
+  "volume": {
+    "yes": {
+      "25": [
+        {
+          "seed": 40009,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        }
+      ],
+      "50": [
+        {
+          "seed": 40009,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        }
+      ],
+      "100": [
+        {
+          "seed": 40009,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        }
+      ]
+    },
+    "no": {
+      "25": [
+        {
+          "seed": 40009,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 3990000,
+          "reach20": 4000000
+        }
+      ],
+      "50": [
+        {
+          "seed": 40009,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 7980000,
+          "reach20": 8000000
+        }
+      ],
+      "100": [
+        {
+          "seed": 40009,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40106,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40203,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40300,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40397,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40494,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40591,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40688,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40785,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40882,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 40979,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41076,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41173,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41270,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41367,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41464,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41561,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41658,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41755,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41852,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 41949,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42046,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42143,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42240,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42337,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42434,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42531,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42628,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42725,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42822,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 42919,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43016,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43113,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43210,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43307,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43404,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43501,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43598,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43695,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43792,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43889,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 43986,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44083,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44180,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44277,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44374,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44471,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44568,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44665,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44762,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44859,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 44956,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45053,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45150,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45247,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45344,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45441,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45538,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45635,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45732,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45829,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 45926,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46023,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46120,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46217,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46314,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46411,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46508,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46605,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46702,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46799,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46896,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 46993,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47090,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47187,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47284,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47381,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47478,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47575,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47672,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47769,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47866,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 47963,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48060,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48157,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48254,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48351,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48448,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48545,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48642,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48739,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48836,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 48933,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49030,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49127,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49224,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49321,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49418,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49515,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        },
+        {
+          "seed": 49612,
+          "broadcast": 15960000,
+          "reach20": 16000000
+        }
+      ]
+    }
+  },
+  "long_themes": {
+    "1/yes": {
+      "n": 20,
+      "median_active": [
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "median_top5": [
+        0.28294791666666663,
+        0.29594791666666664,
+        0.3070104166666666,
+        0.30628125
+      ],
+      "new_losses": [
+        0,
+        0,
+        0
+      ],
+      "loss_any": [
+        0,
+        0,
+        0
+      ]
+    },
+    "1/no": {
+      "n": 20,
+      "median_active": [
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "median_top5": [
+        0.18327083333333333,
+        0.19591666666666668,
+        0.20578125,
+        0.21808333333333335
+      ],
+      "new_losses": [
+        0,
+        0,
+        0
+      ],
+      "loss_any": [
+        0,
+        0,
+        0
+      ]
+    },
+    "20/yes": {
+      "n": 20,
+      "median_active": [
+        9.0,
+        8.5,
+        8.0,
+        8.0
+      ],
+      "median_top5": [
+        0.6980208333333333,
+        0.6984583333333334,
+        0.7277083333333334,
+        0.7430729166666667
+      ],
+      "new_losses": [
+        3,
+        3,
+        2
+      ],
+      "loss_any": [
+        3,
+        3,
+        2
+      ]
+    },
+    "20/no": {
+      "n": 20,
+      "median_active": [
+        39.0,
+        39.0,
+        39.0,
+        39.0
+      ],
+      "median_top5": [
+        0.30505208333333333,
+        0.3033958333333333,
+        0.3007916666666667,
+        0.3028645833333333
+      ],
+      "new_losses": [
+        2,
+        3,
+        1
+      ],
+      "loss_any": [
+        2,
+        3,
+        1
+      ]
+    }
+  }
+}

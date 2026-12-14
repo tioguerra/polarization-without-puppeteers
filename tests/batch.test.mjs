@@ -30,7 +30,8 @@ test('the original batch command covers each archived run and the corrected exam
   const {experiments} = await import('../experiments/run_all.mjs');
   const expected = new Set(), files = new Set();
   const dir = join(root, 'results/measures');
-  for (const name of readdirSync(dir).filter(n => n.endsWith('.json'))) {
+  // Coverage is measured again from the main runs, not a separate grid.
+  for (const name of readdirSync(dir).filter(n => n.endsWith('.json') && n !== 'coverage_main.json')) {
     const group = name.slice(0, -5), rows = JSON.parse(readFileSync(join(dir, name)));
     for (const row of rows) expected.add(key(group, row));
     assert.equal(plan.groups[group], rows.length);

@@ -34,6 +34,21 @@ class Analysis(unittest.TestCase):
         self.assertEqual([d['seed'] for d in rows], [40203])
         self.assertGreater(rows[0]['weak']['0'], 0)
 
+    def test_external_measurement_preserves_both_products_without_touching_references(self):
+        raw, out = self.root / 'experiment', self.root / 'measured'
+        subprocess.run(['node', str(ROOT / 'model/simulate.mjs'), '--seed', '40203', '--reach', '20', '--rounds', '2',
+                        '--detail', '0', '--snapshots', '0,2', '--diagnostics', 'yes', '--out', str(raw / 'uniform')], check=True, capture_output=True)
+        self.analyze('measure', '--raw', str(raw), '--out', str(out), '--jobs', '1', 'uniform')
+        row, = json.loads((out / 'measures/uniform.json').read_text())
+        self.assertGreater(row['weak']['0'], 0)
+        self.assertIn('2', row['states'])
+        self.assertEqual(row['diagnostics'][0]['turns'], 800)
+        self.assertFalse((self.results / 'measures/uniform.json').exists())
+        result = subprocess.run([sys.executable, '-B', str(self.root / 'analysis/measure.py'), '--raw', str(raw),
+                                 '--jobs', '1', 'uniform'], capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('--out is required with --raw', result.stderr)
+
     def test_rebuild_example_from_new_raw_runs(self):
         # No pre-existing example, no imported raw files. The original batch
         # omitted the second round required for utterance 421.
@@ -46,6 +61,9 @@ class Analysis(unittest.TestCase):
     def test_original_measures_reproduce_numbers_in_isolation(self):
         shutil.copytree(ORIGINAL / 'measures', self.results / 'measures')
         shutil.copyfile(ORIGINAL / 'example.json', self.results / 'example.json')
+        revision = ORIGINAL / 'revision_numbers.json'
+        if revision.is_file():
+            shutil.copyfile(revision, self.results / revision.name)
         self.analyze('make_numbers')
         self.assertEqual(json.loads((self.results / 'numbers.json').read_text()),
                          json.loads((ORIGINAL / 'numbers.json').read_text()))

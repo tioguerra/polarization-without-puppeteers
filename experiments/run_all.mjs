@@ -81,16 +81,18 @@ async function pool(tasks, jobs, out) {
 
 async function cli() {
   const {values: args} = parseArgs({options: {
-    'dry-run': {type: 'boolean'}, out: {type: 'string', default: RAW},
+    'dry-run': {type: 'boolean'}, out: {type: 'string'},
     jobs: {type: 'string'}, group: {type: 'string'}, seed: {type: 'string'}, reach: {type: 'string'},
   }});
-  if (!args.out) throw new Error('Invalid --out');
-  const out = resolve(args.out);
+  const pilot = ['n1', 'n1-reference', 'n3', 'n4'].includes(args.group);
+  if (args.out === '') throw new Error('Invalid --out');
+  const out = resolve(args.out ?? RAW);
+  if (pilot && (!args.out || out === RAW)) throw new Error(`${args.group} requires --out separate from the reference raw directory`);
   const requested = Number(args.jobs ?? process.env.JOBS ?? defaultJobs());
   if (!Number.isInteger(requested) || requested < 1 || requested > availableParallelism()) {
     throw new Error(`--jobs must be between 1 and ${availableParallelism()}`);
   }
-  const tasks = [...experiments(out)].filter(({group, options: o}) =>
+  const tasks = [...(pilot ? revisionGrid(out, args.group) : experiments(out))].filter(({group, options: o}) =>
     (args.group === undefined || args.group === group) &&
     (args.seed === undefined || args.seed === String(o.seed)) &&
     (args.reach === undefined || args.reach === (o.listeners === 'all' ? 'all' : String(o.reach))));
@@ -106,6 +108,19 @@ async function cli() {
   }
   console.log(JSON.stringify({total: tasks.length, groups, jobs, out, byFilename}));
   if (!args['dry-run']) await pool(tasks, jobs, out);
+}
+
+// Opt in to revision conditions; the published grid and filenames are unchanged.
+function* revisionGrid(out, group) {
+  const reach = group === 'n4' ? '3' : '20';
+  const rules = group === 'n3' ? ['0.05','0.10','0.25','0.50','0.75'].map(p => ['--reply-probability', p])
+    : group === 'n1' ? [['--reply-mode', 'uniform']] : replies.map(reply => ['--reply', reply]);
+  const extra = group === 'n4' ? ['--global-slots', '5'] : [];
+  for (const seed of main) for (const rule of rules) {
+    const options = parseOptions(['--reach', reach, '--seed', String(seed), '--diagnostics', 'yes', '--detail', '50,100',
+      '--out', join(out, group), '--skip-existing', 'yes', ...rule, ...extra]);
+    yield {group, options};
+  }
 }
 
 if (!isMainThread) {

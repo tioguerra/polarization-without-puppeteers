@@ -1,0 +1,433 @@
+{
+  "icc_spec": "ICC(A,1), two-way mixed, single rating, absolute agreement",
+  "by_field": {
+    "secular": {
+      "icc_a1": 0.8566649076455473,
+      "mean_absolute_difference": 0.18016666666666667,
+      "fraction_different": 0.17833333333333334,
+      "fraction_two_or_more": 0.00175
+    },
+    "self_expression": {
+      "icc_a1": 0.8634508398191719,
+      "mean_absolute_difference": 0.23933333333333334,
+      "fraction_different": 0.23725,
+      "fraction_two_or_more": 0.002
+    },
+    "religion": {
+      "icc_a1": 0.8577846006435071,
+      "mean_absolute_difference": 0.049,
+      "fraction_different": 0.04858333333333333,
+      "fraction_two_or_more": 0.0004166666666666667
+    },
+    "authority": {
+      "icc_a1": 0.8456674141427031,
+      "mean_absolute_difference": 0.14316666666666666,
+      "fraction_different": 0.14241666666666666,
+      "fraction_two_or_more": 0.00075
+    },
+    "family": {
+      "icc_a1": 0.882162186121103,
+      "mean_absolute_difference": 0.0755,
+      "fraction_different": 0.074,
+      "fraction_two_or_more": 0.0011666666666666668
+    },
+    "life": {
+      "icc_a1": 0.9387374632208393,
+      "mean_absolute_difference": 0.028666666666666667,
+      "fraction_different": 0.026583333333333334,
+      "fraction_two_or_more": 0.0018333333333333333
+    },
+    "nation": {
+      "icc_a1": 0.917419618136603,
+      "mean_absolute_difference": 0.034666666666666665,
+      "fraction_different": 0.034416666666666665,
+      "fraction_two_or_more": 0.00025
+    },
+    "security": {
+      "icc_a1": 0.7973996846255783,
+      "mean_absolute_difference": 0.1755,
+      "fraction_different": 0.1725,
+      "fraction_two_or_more": 0.003
+    },
+    "order": {
+      "icc_a1": 0.8529550445231936,
+      "mean_absolute_difference": 0.13766666666666666,
+      "fraction_different": 0.13683333333333333,
+      "fraction_two_or_more": 0.00075
+    },
+    "environment": {
+      "icc_a1": 0.8965967262403283,
+      "mean_absolute_difference": 0.026166666666666668,
+      "fraction_different": 0.026,
+      "fraction_two_or_more": 0.00016666666666666666
+    },
+    "tolerance": {
+      "icc_a1": 0.8937856236931894,
+      "mean_absolute_difference": 0.07083333333333333,
+      "fraction_different": 0.06891666666666667,
+      "fraction_two_or_more": 0.00175
+    },
+    "gender": {
+      "icc_a1": 0.9061752588811165,
+      "mean_absolute_difference": 0.03783333333333333,
+      "fraction_different": 0.036166666666666666,
+      "fraction_two_or_more": 0.0015
+    },
+    "participation": {
+      "icc_a1": 0.8998926787847884,
+      "mean_absolute_difference": 0.08166666666666667,
+      "fraction_different": 0.08091666666666666,
+      "fraction_two_or_more": 0.00075
+    },
+    "trust": {
+      "icc_a1": 0.6825446427030596,
+      "mean_absolute_difference": 0.14833333333333334,
+      "fraction_different": 0.14775,
+      "fraction_two_or_more": 0.0005833333333333334
+    },
+    "well_being": {
+      "icc_a1": 0.7645205115571879,
+      "mean_absolute_difference": 0.08816666666666667,
+      "fraction_different": 0.08716666666666667,
+      "fraction_two_or_more": 0.0009166666666666666
+    },
+    "equality": {
+      "icc_a1": 0.8873353010721078,
+      "mean_absolute_difference": 0.07583333333333334,
+      "fraction_different": 0.07483333333333334,
+      "fraction_two_or_more": 0.00075
+    },
+    "state_ownership": {
+      "icc_a1": 0.8368795411089867,
+      "mean_absolute_difference": 0.052833333333333336,
+      "fraction_different": 0.052583333333333336,
+      "fraction_two_or_more": 0.00025
+    },
+    "government": {
+      "icc_a1": 0.8156738454940526,
+      "mean_absolute_difference": 0.1285,
+      "fraction_different": 0.12758333333333333,
+      "fraction_two_or_more": 0.0009166666666666666
+    },
+    "environment_over_growth": {
+      "icc_a1": 0.8594798288121083,
+      "mean_absolute_difference": 0.032,
+      "fraction_different": 0.03141666666666667,
+      "fraction_two_or_more": 0.0005833333333333334
+    },
+    "science": {
+      "icc_a1": 0.8758447722144168,
+      "mean_absolute_difference": 0.072,
+      "fraction_different": 0.07133333333333333,
+      "fraction_two_or_more": 0.0005
+    },
+    "public_religion": {
+      "icc_a1": 0.8946157158145084,
+      "mean_absolute_difference": 0.0425,
+      "fraction_different": 0.04158333333333333,
+      "fraction_two_or_more": 0.0009166666666666666
+    },
+    "personal_freedom": {
+      "icc_a1": 0.9483075085671744,
+      "mean_absolute_difference": 0.09283333333333334,
+      "fraction_different": 0.092,
+      "fraction_two_or_more": 0.0006666666666666666
+    },
+    "economic_freedom": {
+      "icc_a1": 0.9215611983680871,
+      "mean_absolute_difference": 0.0585,
+      "fraction_different": 0.05825,
+      "fraction_two_or_more": 0.00025
+    }
+  },
+  "geometry": {
+    "A": {
+      "quantiles_centered_norms": [
+        0.4120528637201785,
+        2.2381437761010794,
+        2.744228044915364,
+        3.300952523514993,
+        5.436707419247425
+      ],
+      "mean_norm": 2.7759652264377848,
+      "norm_of_unit_mean": 0.018506908064171358,
+      "squared_singular_share": [
+        0.264115939034612,
+        0.1296870644516602,
+        0.09063834322075769,
+        0.07626768777897745,
+        0.056629603836426054,
+        0.04842009991059473,
+        0.040335960332002624,
+        0.03546913437454037,
+        0.03170135467100264,
+        0.030678740934393236,
+        0.028143668865162896,
+        0.02467038670833314,
+        0.02027141328920388,
+        0.019730129357650814,
+        0.01869203176050794,
+        0.01547290735691713,
+        0.014534508001960822,
+        0.012656928768057666,
+        0.010976210934111982,
+        0.010532211000646684,
+        0.009307833383649336,
+        0.007586226796489865,
+        0.0034816152323406562
+      ],
+      "aligned_direction_cosines": [
+        [
+          0.9998175869799472,
+          0.00551077981456826
+        ],
+        [
+          -0.005702551136748564,
+          0.99889045833295
+        ]
+      ],
+      "correlation_abs_projections": -0.6158935968682996,
+      "negative_opposite_pairs": 89484
+    },
+    "B": {
+      "quantiles_centered_norms": [
+        0.4086346167421453,
+        2.1858596135159276,
+        2.712467926077652,
+        3.2635267979420624,
+        5.5083102899164995
+      ],
+      "mean_norm": 2.7404429320696635,
+      "norm_of_unit_mean": 0.019390297520563336,
+      "squared_singular_share": [
+        0.2639014827681529,
+        0.1256639315465481,
+        0.09088538394983572,
+        0.07785637864064142,
+        0.05764965766908521,
+        0.04949318224600594,
+        0.03993731046447645,
+        0.03508547149619716,
+        0.031745311087328615,
+        0.030626444322634977,
+        0.027681630771327223,
+        0.024786110176143548,
+        0.02188636158452946,
+        0.01953081135019883,
+        0.01748217180367465,
+        0.016929656974212358,
+        0.014557419734200704,
+        0.012648376030144728,
+        0.011055657985744174,
+        0.010157905349434504,
+        0.009166611598518105,
+        0.008282094582243724,
+        0.002990637868721474
+      ],
+      "aligned_direction_cosines": [
+        [
+          0.9998937774617305,
+          0.003587764535989858
+        ],
+        [
+          -0.003791930613533626,
+          0.9997045358862279
+        ]
+      ],
+      "correlation_abs_projections": -0.6134645777290071,
+      "negative_opposite_pairs": 89073
+    },
+    "C": {
+      "quantiles_centered_norms": [
+        0.4052722079047612,
+        2.172756438296127,
+        2.701063783493459,
+        3.2644862630129676,
+        6.108988914910551
+      ],
+      "mean_norm": 2.7320467500545744,
+      "norm_of_unit_mean": 0.020316883135613133,
+      "squared_singular_share": [
+        0.26286396896842984,
+        0.12431582335080084,
+        0.08956595475239193,
+        0.07854782825695665,
+        0.05781133175925881,
+        0.049544141725686754,
+        0.04112158276860367,
+        0.03569580336317328,
+        0.031249560175920274,
+        0.0301847579066961,
+        0.027317085943169676,
+        0.023839368400887063,
+        0.021171936732239473,
+        0.02003769890101347,
+        0.018507252920651328,
+        0.01748011236170004,
+        0.014898798108545906,
+        0.013104934961015207,
+        0.011936619335136595,
+        0.010446772700776309,
+        0.008978602492762913,
+        0.00830515103542448,
+        0.0030749130787592806
+      ],
+      "aligned_direction_cosines": [
+        [
+          0.9997270498552474,
+          0.014788433052482472
+        ],
+        [
+          -0.014810662042311254,
+          0.9993817247666507
+        ]
+      ],
+      "correlation_abs_projections": -0.6167389542466086,
+      "negative_opposite_pairs": 90052
+    },
+    "M": {
+      "quantiles_centered_norms": [
+        0.40813507091539064,
+        2.0778639376230195,
+        2.6229524906269885,
+        3.137723751071504,
+        5.524995405980995
+      ],
+      "mean_norm": 2.6263191744956575,
+      "norm_of_unit_mean": 0.019280434602127947,
+      "squared_singular_share": [
+        0.28243959182004813,
+        0.13427390861808702,
+        0.09343904693343741,
+        0.0791787621092468,
+        0.057735037742977974,
+        0.04987687449590763,
+        0.04013366641391779,
+        0.034690566739705914,
+        0.031072330867284476,
+        0.028630674337748012,
+        0.025385786382879326,
+        0.02197096566093174,
+        0.019291945014422125,
+        0.018582633115574294,
+        0.015310595850052424,
+        0.013575182625660742,
+        0.012292487863235878,
+        0.010239027447519967,
+        0.008698643329645098,
+        0.008215398714896134,
+        0.007084301534981118,
+        0.005551063957819617,
+        0.0023315084240203942
+      ],
+      "aligned_direction_cosines": [
+        [
+          1.0000000000000002,
+          5.1138459715039095e-17
+        ],
+        [
+          5.1138459715039095e-17,
+          1.0000000000000009
+        ]
+      ],
+      "correlation_abs_projections": -0.6332386786048498,
+      "negative_opposite_pairs": 91011
+    },
+    "N": {
+      "quantiles_centered_norms": [
+        0.9999999999999996,
+        0.9999999999999999,
+        1.0,
+        1.0,
+        1.0000000000000002
+      ],
+      "mean_norm": 1.0,
+      "norm_of_unit_mean": 4.822000076491932e-17,
+      "squared_singular_share": [
+        0.043478260869565404,
+        0.04347826086956537,
+        0.04347826086956536,
+        0.04347826086956528,
+        0.04347826086956526,
+        0.04347826086956524,
+        0.04347826086956524,
+        0.04347826086956522,
+        0.04347826086956522,
+        0.04347826086956522,
+        0.04347826086956522,
+        0.043478260869565216,
+        0.0434782608695652,
+        0.043478260869565195,
+        0.04347826086956518,
+        0.04347826086956518,
+        0.04347826086956518,
+        0.04347826086956518,
+        0.04347826086956517,
+        0.04347826086956517,
+        0.04347826086956516,
+        0.04347826086956516,
+        0.04347826086956515
+      ],
+      "aligned_direction_cosines": [
+        [
+          0.2785210672158721,
+          0.09845935617825724
+        ],
+        [
+          -0.15182840753904306,
+          0.3112449194907433
+        ]
+      ],
+      "correlation_abs_projections": -0.46676281300379885,
+      "negative_opposite_pairs": 84720
+    }
+  },
+  "issues": {
+    "freedom_order": {
+      "abortion_on_request": 1,
+      "adoption_by_same_sex_couples": 1,
+      "assisted_dying": 1,
+      "binding_referendums": 1,
+      "death_penalty": -1,
+      "easier_divorce": 1,
+      "environment_over_economic_growth": 1,
+      "facial_recognition_by_the_police": -1,
+      "government_by_experts": -1,
+      "guns_for_self_defense": 1,
+      "harsher_sentences_for_bribery": -1,
+      "legal_prostitution": 1,
+      "mandatory_community_service": -1,
+      "mandatory_military_service": -1,
+      "mandatory_vaccination_of_children": -1,
+      "mandatory_voting": -1,
+      "more_immigration": 1,
+      "mothers_at_home": -1,
+      "national_pride_in_schools": -1,
+      "order_over_freedom_of_speech": -1,
+      "priority_to_citizens_when_jobs_are_scarce": -1,
+      "priority_to_men_when_jobs_are_scarce": -1,
+      "protests_that_block_roads": 1,
+      "punishment_for_insulting_religion": -1,
+      "religious_teaching_in_public_schools": -1,
+      "rule_by_a_strong_leader": -1,
+      "shorter_working_hours": 1,
+      "spanking_of_children": -1,
+      "surveillance_of_online_communication": -1,
+      "welcome_to_refugees": 1
+    },
+    "economy": {
+      "genetically_modified_crops": -1,
+      "more_equal_incomes": 1,
+      "public_funding_of_campaigns": 1,
+      "replacement_of_workers_by_artificial_intelligence": -1,
+      "state_ownership_of_major_industries": 1,
+      "stronger_labor_unions": 1,
+      "universal_basic_income": 1,
+      "wealth_tax": 1
+    },
+    "other": {
+      "nuclear_power": -1,
+      "religious_leaders_out_of_politics": 1
+    }
+  }
+}

@@ -177,13 +177,20 @@ export class Model {
   /**
    * catalog: {vectors: Float64Array(n * k) of unit vectors, k, issues: issue of each statement}
    * options: reach (conversation radii), listeners (number, or 'all'), reply (counterpoints on or off),
-   *          movement (on or off), beta (null for the sign rule, or the steepness of gradual acceptance), seed
+   *          movement (on or off), beta (null for the sign rule, or the steepness of gradual acceptance), seed,
+   *          replyMode (weighted or uniform), replyProbability (per eligible turn)
    */
-  constructor(catalog, {reach, listeners = 20, reply = true, movement = true, beta = null, seed}) {
+  constructor(catalog, {reach, listeners = 20, reply = true, movement = true, beta = null, seed,
+    replyMode = 'weighted', replyProbability = 1, globalSlots = 0}) {
     const p = PARAMETERS;
     this.X = catalog.vectors; this.k = catalog.k; this.issues = catalog.issues; this.n = this.issues.length;
     this.reach = listeners === 'all' ? 99 : reach;
-    this.listeners = listeners; this.reply = reply; this.beta = beta;
+    this.listeners = listeners; this.reply = reply && replyProbability !== 0; this.beta = beta;
+    this.uniformReply = replyMode === 'uniform';
+    this.replyProbability = replyProbability;
+    // A gate draw must never advance the original choice or reception streams.
+    this.replyGate = this.reply && replyProbability < 1 ? new Random(seed ^ 0x9e3779b9) : null;
+    this.window = null;
     this.step = movement ? p.step : 0; this.randomStep = movement ? p.randomStep : 0;
 
     const n = this.n, k = this.k;
@@ -191,7 +198,7 @@ export class Model {
       throw new Error('Invalid catalog size');
     }
     this.data = {n, k, vectors: this.X, issues: this.issues};
-    if (reply) {
+    if (this.reply) {
       if (!replyTables.has(catalog)) replyTables.set(catalog, replyTable(this.data));
       this.replies = replyTables.get(catalog);
     }
@@ -203,6 +210,10 @@ export class Model {
     this.forgetting = new Random(seed ^ 0x452821e6);
     this.steering = new Random(seed ^ 0x082efa98);
     this.audience = new Random(seed ^ 0x5bd1e995);
+    this.globalAudience = globalSlots ? new Random(seed ^ 0xc2b2ae35) : null;
+    this.globalSlots = globalSlots;
+    this.selected = globalSlots ? new Uint8Array(P.people) : null;
+    this.localDrawn = 0;
     this.rng = {world, schedule: this.schedule, motion: this.motion, choice: this.choice,
       reception: this.reception, forgetting: this.forgetting, steering: this.steering, audience: this.audience};
     this.limit = P.radius * this.reach;
@@ -306,7 +317,9 @@ export class Model {
     const t = this.dot(p, statement);
     if (Math.abs(t) > 1e-7) return t > 0;
     const c = this.cosine(p, statement);
-    return Math.abs(c) <= EPSILON ? this.reception.next() < .5 : c > 0;
+    if (Math.abs(c) > EPSILON) return c > 0;
+    if (this.window) this.window.ties++;
+    return this.reception.next() < .5;
   }
 
   learn(p, statement) {
@@ -328,7 +341,19 @@ export class Model {
     const draw = this.choice.next();  // exactly one draw, even for a single candidate
     const memory = p.memory, rejected = p.heard;
     p.heard = null;
-    if (rejected === null || !this.reply) return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    const window = this.window;
+    if (rejected === null) return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    if (window) window.pending++;
+    if (!this.reply) {
+      if (window) {
+        const issue = this.issues[rejected];
+        if (memory.some(s => s !== rejected && this.issues[s] === issue)) {
+          window.eligible++;
+          window.declined++;
+        } else window.noAlternative++;
+      }
+      return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    }
     const {topic, row, col, angle2, opposed} = this.replies;
     const issue = topic[rejected], base = row[rejected], ids = this.candidates, w = this.weights;
     let count = 0, min = Infinity;
@@ -339,9 +364,18 @@ export class Model {
       ids[count] = statement; w[count++] = t;
       if (t < min) min = t;
     }
-    if (!count) return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    if (!count) {
+      if (window) window.noAlternative++;
+      return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    }
+    if (window) window.eligible++;
+    if (this.replyGate && this.replyGate.next() >= this.replyProbability) {
+      if (window) window.declined++;
+      return {statement: memory[Math.floor(draw * P.memory)], replyTo: null};
+    }
     let i = 0;
-    if (count > 1) {
+    if (this.uniformReply) i = Math.floor(draw * count);
+    else if (count > 1) {
       if (p.changes) this.rebuild(p);
       const length = Math.min(1 - 1e-9, Math.max(1e-9, p.norm / P.memory));
       const variance = -2 * Math.log(length);
@@ -354,7 +388,12 @@ export class Model {
       while (i < count - 1 && u >= w[i]) u -= w[i++];
     }
     this.stats.replies++;
-    this.opposed += opposed[base + col[ids[i]]];
+    const isOpposed = opposed[base + col[ids[i]]];
+    this.opposed += isOpposed;
+    if (window) {
+      window.replies++;
+      window.opposed += isOpposed;
+    }
     return {statement: ids[i], replyTo: rejected};
   }
 
@@ -370,10 +409,25 @@ export class Model {
       ids.set(list);
       count = list.length;
     } else count = this.space.neighbors(speaker, this.limit, ids);
-    const n = Math.min(count, this.listeners);
+    const n = Math.min(count, this.listeners - this.globalSlots);
     for (let i = 0; i < n; i++) {
       const j = i + Math.floor(this.audience.next() * (count - i));
       const tmp = ids[i]; ids[i] = ids[j]; ids[j] = tmp;
+    }
+    if (this.globalAudience) {
+      this.localDrawn = n;
+      const selected = this.selected, pool = others[speaker];
+      selected.fill(0);
+      for (let i = 0; i < n; i++) selected[ids[i]] = 1;
+      // Rejection sampling is uniform over agents not already selected.
+      // Some of those agents may be within the local radius.
+      for (let i = n; i < this.listeners; i++) {
+        let id;
+        do id = pool[Math.floor(this.globalAudience.next() * pool.length)]; while (selected[id]);
+        selected[id] = 1;
+        ids[i] = id;
+      }
+      return this.listeners;
     }
     return n;
   }

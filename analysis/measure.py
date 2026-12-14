@@ -1,9 +1,10 @@
 """Measures every run in results/raw/ and writes results/measures/<folder>.json and results/example.json.
 
-Usage: python3 analysis/measure.py [--raw results/raw] [--jobs 8] [folder ...]
+Usage: python3 analysis/measure.py [--raw INPUT --out OUTPUT] [--jobs 8] [folder ...]
 """
-import argparse, glob, json, os
+import argparse, glob, json, os, re
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 import numpy as np
 from common import (EXAMPLE_SEED, ISSUE, RESULTS, ROOT, SCORES, SIDE, VECTORS, X, blocs, load, positions, two_sides, values)
 
@@ -11,16 +12,19 @@ FOLDERS = ['main', 'everyone', 'gradual', 'neutral', 'still', 'listeners', 'long
 STRENGTH = np.abs(SCORES).mean(1)
 
 
-def measure(path):
+def measure(path, weak_only=False):
     d = load(path)
     vectors = VECTORS[d['catalog']]
     m = {k: d[k] for k in ('listeners', 'reach', 'reply', 'movement', 'catalog', 'beta', 'seed', 'rounds')}
 
-    if 'details' in d:   # share of utterances with weak agreement or disagreement, per round
+    if 'details' in d:   # share of receptions with weak agreement or disagreement, per round
         weak = {}
         for e in d['details']:
             weak.setdefault(e['utterance'] // 400, []).extend(c for _, c, _ in e['listeners'])
         m['weak'] = {r: round(float((np.abs(c) < .25).mean()), 4) for r, c in weak.items()}
+    if weak_only:
+        if 'weak' not in m:
+            raise ValueError(f'Missing receptor details in {path}')
         return m
 
     states = {}
@@ -31,8 +35,10 @@ def measure(path):
             states[r] = {'blocs': n, 'two_sides': two_sides(v)}
     m['states'] = states
 
-    # Final state. `v`, `label` and `n` come from the last snapshot.
+    # Resolve the final state explicitly (JSON ordering is not part of the format).
     memory = np.array([p['m'] for p in d['snapshots'][str(d['rounds'])]])
+    v = values(memory, vectors)
+    label, n = blocs(v)
     unit = lambda a: a / np.linalg.norm(a, axis=1)[:, None]
     if n == 2:
         u = unit(v)
@@ -54,6 +60,12 @@ def measure(path):
         m['reply_share'] = c['replies'] / c['utterances']
         m['cascade_mean'] = sum(k * n for k, n in sizes.items()) / sum(sizes.values())
         m['cascade_max'] = max(sizes)
+    if 'configuration' in d:
+        m['configuration'] = d['configuration']
+    if 'diagnostics' in d:
+        m['diagnostics'] = d['diagnostics']
+        m['opposed_replies'] = d['opposedReplies']
+        m['cascade_sizes'] = d.get('cascade', {}).get('sizes', {})
     return m
 
 
@@ -77,16 +89,28 @@ def example(raw):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('folders', nargs='*', default=FOLDERS + ['narrative'])
-    ap.add_argument('--raw', default=os.path.join(ROOT, 'results', 'raw'))
+    ap.add_argument('--raw')
+    ap.add_argument('--out')
     ap.add_argument('--jobs', type=int, default=8)
     a = ap.parse_args()
-    os.makedirs(os.path.join(RESULTS, 'measures'), exist_ok=True)
+    if a.raw and (not a.out or os.path.realpath(a.out) == os.path.realpath(RESULTS)):
+        ap.error('--out is required with --raw and must differ from the reference results directory')
+    if any(not re.fullmatch(r'[A-Za-z0-9_-]+', folder) for folder in a.folders):
+        ap.error('Invalid experiment folder name')
+    raw = a.raw or os.path.join(ROOT, 'results', 'raw')
+    out = a.out or RESULTS
+    os.makedirs(os.path.join(out, 'measures'), exist_ok=True)
     for folder in a.folders:
         if folder == 'narrative':
-            json.dump(example(a.raw), open(os.path.join(RESULTS, 'example.json'), 'w'), separators=(',', ':'))
+            row = example(raw)
+            with open(os.path.join(out, 'example.json'), 'w') as f:
+                json.dump(row, f, separators=(',', ':'))
         else:
-            paths = sorted(glob.glob(f'{a.raw}/{folder}/*.json.gz'))
+            paths = sorted(glob.glob(f'{raw}/{folder}/*.json.gz'))
+            if not paths:
+                ap.error(f'No runs found in {raw}/{folder}')
             with ProcessPoolExecutor(a.jobs) as ex:
-                runs = list(ex.map(measure, paths, chunksize=4))
-            json.dump(runs, open(os.path.join(RESULTS, 'measures', folder + '.json'), 'w'), separators=(',', ':'))
+                runs = list(ex.map(partial(measure, weak_only=folder == 'early'), paths, chunksize=4))
+            with open(os.path.join(out, 'measures', folder + '.json'), 'w') as f:
+                json.dump(runs, f, separators=(',', ':'))
             print(folder, len(runs), 'runs', flush=True)

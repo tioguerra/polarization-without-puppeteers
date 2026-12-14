@@ -23,8 +23,9 @@ plt.rcParams.update({'text.usetex': True, 'text.latex.preamble': r'\usepackage[T
 measures = lambda folder: json.load(open(os.path.join(RESULTS, 'measures', folder + '.json')))
 EXAMPLE = json.load(open(os.path.join(RESULTS, 'example.json')))
 REACH_LABEL = 'Reach $R$ (conversation radii)'
-COLOR = {1: '#b9b8b0', 2: '#1c5cab', 2.5: '#6da7ec', 3: '#f2c879', 4: '#d98e2b'}
-LABEL = {1: 'one bloc (consensus)', 2: 'two opposing blocs (polarized)', 2.5: 'two blocs, not opposing', 3: 'three blocs', 4: 'four or more'}
+COLOR = {0: '#655b62', 1: '#b9b8b0', 1.5: '#898781', 2: '#1c5cab', 2.5: '#6da7ec', 3: '#f2c879', 4: '#d98e2b'}
+LABEL = {0: 'no recognized bloc', 1: 'one recognized bloc', 1.5: 'one bloc, partial coverage',
+         2: 'two opposing blocs (polarized)', 2.5: 'two blocs, not opposing', 3: 'three blocs', 4: 'four or more'}
 percent = matplotlib.ticker.FuncFormatter(lambda v, _: rf'{v:.0f}\%')
 
 
@@ -55,15 +56,36 @@ def bottom_legend(f, handles, labels, columns, **kw):
     f.legend(handles, labels, loc='outside lower center', ncol=columns, frameon=False, handlelength=1.1, columnspacing=1.2, **kw)
 
 
-def stack(a, groups):
+def stack(a, groups, full=False, callouts=False):
     """Stacked bars with the outcomes of 100 communities, one bar per group of runs."""
     base = np.zeros(len(groups))
-    for j in (2, 2.5, 3, 4, 1):
-        y = np.array([sum(outcome(state) == j for state in g) for g in groups])
-        a.bar(range(len(groups)), y, bottom=base, color=COLOR[j], width=.84, edgecolor='white', lw=.8, label=LABEL[j])
+    small = [[] for _ in groups]
+    code = lambda s: 1.5 if full and s['blocs'] == 1 and s['unassigned'] else outcome(s)
+    categories = (2, 2.5, 3, 4, 1.5, 1, 0) if full else (2, 2.5, 3, 4, 1, 0)
+    for j in categories:
+        y = np.array([sum(code(state) == j for state in g) for g in groups])
+        if not y.any() and j == 0:
+            continue
+        label = 'full consensus' if full and j == 1 else LABEL[j]
+        a.bar(range(len(groups)), y, bottom=base, color=COLOR[j], width=.84, edgecolor='white', lw=.8, label=label)
         for i in np.flatnonzero(y >= 9):
             a.text(i, base[i] + y[i] / 2, y[i], ha='center', va='center', fontsize=6.5, color='white' if j == 2 else INK)
+        if callouts:
+            for i in np.flatnonzero((y > 0) & (y < 9)):
+                small[i].append((base[i] + y[i] / 2, y[i]))
         base += y
+    assert np.array_equal(base, [len(g) for g in groups])
+    if callouts:
+        assert len(groups) == 2
+        for i, items in enumerate(small):
+            side = -1 if i == 0 else 1
+            top = 97
+            for y, count in reversed(items):
+                text_y = min(y, top)
+                a.annotate(str(count), xy=(i + side * .42, y), xytext=(i + side * .68, text_y),
+                           ha='center', va='center', fontsize=7, arrowprops={'arrowstyle': '-', 'lw': .65, 'color': MUTED})
+                top = text_y - 8
+        a.set_xlim(-.85, 1.85)
     clean(a, None)
     a.spines['left'].set_visible(False)
     a.set_ylim(0, 100)
@@ -106,7 +128,7 @@ def fig2():   # one utterance
     b.spines['left'].set_visible(False)
     b.set(yticks=[], xlim=(-m, m), xlabel='Agreement between the opinion and the values of the listener')
     b.set_title('(b) Reaction of the 20 listeners')
-    b.text(m * .07, n / 2 - .5, f'{n} reject it, step away,\nand will voice a counterpoint', va='center')
+    b.text(m * .07, n / 2 - .5, f'{n} reject it, try to step away,\nand may reply on the same issue', va='center')
     b.text(-m * .07, n + (len(listeners) - n) / 2 - .5, f'{len(listeners) - n} accept it,\nstep closer, and\nremember it', va='center', ha='right')
     save(f, 2)
 
@@ -136,27 +158,37 @@ def fig3():   # the same community in three conditions
         a.axhline(0, color='#c3c2b7', lw=.8, zorder=0)
         a.axvline(0, color='#c3c2b7', lw=.8, zorder=0)
         a.set(xlim=(-.85, .85), ylim=(-.85, .85))
-        a.set_xticks([-.5, .5], ['order', 'freedom'])
-        a.set_yticks([-.5, .5], ['market', 'redistr.'] if k == 0 else ['', ''], rotation=90, va='center')
+        a.set_xticks([-.5, 0, .5], ['$-0.5$\norder', '0', '0.5\nfreedom'])
+        a.set_yticks([-.5, 0, .5], ['$-0.5$', '0', '0.5'] if k == 0 else ['', '', ''])
         a.tick_params(length=2)
         ax[0, k].set(xlim=(-.04, 2.04), ylim=(-.04, 2.04), xticks=[], yticks=[])
         for a in ax[:, k]:
             a.set_aspect('equal')
     ax[0, 0].set_ylabel('Social space\n(social affinity)')
-    ax[1, 0].set_ylabel('Values\n(average opinion)')
+    ax[1, 0].set_ylabel('Values\n(market to redistribution)')
     save(f, 3)
 
 
 def fig4():   # outcome against reach
     runs = measures('main')
+    rows = measures('coverage_main')
+    coverage = {(r['reach'], r['reply'], r['seed']):r for r in rows}
+    assert len(coverage) == len(rows) == len(runs)
+    def final(run):
+        state = run['states']['3000']
+        measured = coverage[run['reach'], run['reply'], run['seed']]
+        assert measured['blocs'] == state['blocs']
+        return {**state, 'unassigned': measured['unassigned']}
     f, ax = figure(2.6, 1, 2)
     for a, reply, title in ((ax[0], 1, '(a) With counterpoint'), (ax[1], 0, '(b) Without counterpoint')):
-        stack(a, [[r['states']['3000'] for r in condition(runs, reply, R)] for R in REACHES])
+        stack(a, [[final(r) for r in condition(runs, reply, R)] for R in REACHES], full=True)
+        a.set_yticks([0, 25, 50, 75, 100])
         a.set_xticks(range(len(REACHES)), REACHES)
         a.set_title(title)
         a.set_xlabel(REACH_LABEL)
     ax[0].set_ylabel('Communities (of 100)')
-    bottom_legend(f, *ax[0].get_legend_handles_labels(), 3)
+    handles = dict((t,h) for a in ax for h,t in zip(*a.get_legend_handles_labels()))
+    bottom_legend(f, handles.values(), handles.keys(), 3)
     save(f, 4)
 
 
@@ -215,7 +247,7 @@ def fig7():   # change of values, rejections, and counterpoints
         band(ax[0], x, [[100 * r['changed_side'] for r in g] for g in group], color, marker)
         band(ax[1], x, [[100 * r['rejected_late'] for r in g] for g in group], color, marker)
     band(ax[2], x, [[100 * r['reply_share'] for r in condition(runs, 1, R)] for R in REACHES], YES)
-    titles = ('(a) People with values\nopposed to the initial ones', '(b) Utterances rejected\nby the listeners',
+    titles = ('(a) People with values\nopposed to the initial ones', '(b) Rejected receptions\n(late rounds)',
               '(c) Utterances that are\ncounterpoints')
     for a, title, top in zip(ax, titles, (60, 60, 100)):
         a.set_title(title)
@@ -247,7 +279,7 @@ def fig8():   # issues and strength of the remembered statements
     b.spines['left'].set_visible(False)
     b.set_xticks(range(len(REACHES)), REACHES)
     b.set_xlabel(REACH_LABEL)
-    b.set_title('(b) Strength of remembered opinions')
+    b.set_title('(b) Mean absolute score of remembered opinions')
     b.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: rf'{v:.1f}$\times$'))
     reply_legend(f)
     save(f, 8)
@@ -257,12 +289,12 @@ def fig9():   # everyone hears everything
     everyone, main = measures('everyone'), measures('main')
     f, (a, b) = figure(2.85, 1, 2, width_ratios=[1, 1.25])
     groups = [condition(everyone, 1), condition(everyone, 0)]
-    stack(a, [[r['states']['3000'] for r in g] for g in groups])
+    stack(a, [[r['states']['3000'] for r in g] for g in groups], callouts=True)
     a.set_xticks([0, 1], ['with\ncounterpoint', 'without\ncounterpoint'])
     a.set_ylabel('Communities (of 100)')
     a.set_title('(a) Whole community listening')
-    rows = [('Reach 20,\nwith counterpoint', condition(main, 1, 20), YES), ('All 400 listen,\nwith counterpoint', groups[0], YES),
-            ('All 400 listen,\nwithout counterpoint', groups[1], NO)]
+    rows = [('Reach 20,\nwith counterpoint', condition(main, 1, 20), YES), ('399 listeners,\nwith counterpoint', groups[0], YES),
+            ('399 listeners,\nwithout counterpoint', groups[1], NO)]
     jitter = np.random.default_rng(1)
     for k, (_, group, color) in enumerate(rows):
         v = [r['cosine_between_blocs'] for r in group if 'cosine_between_blocs' in r]

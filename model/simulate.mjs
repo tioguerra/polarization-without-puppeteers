@@ -7,6 +7,9 @@
 //   [--person 218]   keep everything this person hears
 //   [--skip-existing yes]  reuse a compatible completed run
 //   [--first 200]    keep speaker, statement and parent utterance of every utterance in the first rounds
+//   [--reply-mode weighted|uniform] [--reply-probability 0..1] [--diagnostics yes|no]
+//   [--global-slots 5]  reserve this many audience slots for global draws (and fill any local shortfall)
+import {createHash} from 'node:crypto';
 import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {join, resolve} from 'node:path';
 import {threadId} from 'node:worker_threads';
@@ -19,7 +22,8 @@ const perRound = PARAMETERS.people, cascadeStart = 1000 * perRound;
 const defaults = {
   reach: '1', listeners: '20', reply: 'yes', movement: 'yes', catalog: 'usual', beta: '', seed: '1', rounds: '3000',
   snapshots: '0,10,25,50,100,250,500,1000,1500,2000,2500,3000', out: 'results/raw/other',
-  detail: '', person: '-1', first: '0', 'skip-existing': 'no',
+  detail: '', person: '-1', first: '0', 'skip-existing': 'no', 'reply-mode': 'weighted', diagnostics: 'no',
+  'reply-probability': '', 'global-slots': '0',
 };
 
 function catalog(name) {
@@ -55,11 +59,23 @@ export function parseOptions(args) {
     if (!args[i].startsWith('--') || !Object.hasOwn(o, key) || i + 1 >= args.length) throw new Error(`Invalid option: ${args[i]}`);
     o[key] = args[i + 1];
   }
-  for (const key of ['reply', 'movement', 'skip-existing']) {
+  for (const key of ['reply', 'movement', 'skip-existing', 'diagnostics']) {
     if (!['yes', 'no'].includes(o[key])) throw new Error(`--${key} must be yes or no`);
   }
   if (!['usual', 'neutral'].includes(o.catalog)) throw new Error('--catalog must be usual or neutral');
+  if (!['weighted', 'uniform'].includes(o['reply-mode'])) throw new Error('Invalid --reply-mode');
+  if (o['reply-mode'] !== 'weighted' && o.reply !== 'yes') throw new Error('--reply-mode uniform requires --reply yes');
+  const probability = o['reply-probability'];
+  o['reply-probability'] = probability === '' ? null : Number(probability);
+  if (probability !== '' && (!probability.trim() || !Number.isFinite(o['reply-probability']) ||
+      o['reply-probability'] < 0 || o['reply-probability'] > 1 || o.reply !== 'yes' || o['reply-mode'] !== 'weighted')) {
+    throw new Error('--reply-probability requires a value in [0,1], weighted mode and --reply yes');
+  }
   if (o.listeners !== 'all' && !/^\d+$/.test(o.listeners)) throw new Error('Invalid --listeners');
+  if (!/^\d+$/.test(o['global-slots'])) throw new Error('Invalid --global-slots');
+  o['global-slots'] = Number(o['global-slots']);
+  if (o['global-slots'] && (o.listeners === 'all' || o['global-slots'] > Number(o.listeners) ||
+      Number(o.listeners) >= PARAMETERS.people)) throw new Error('--global-slots requires a finite listener cap below population size');
   for (const key of ['seed', 'rounds', 'first', 'person']) {
     if (!o[key].trim() || !Number.isSafeInteger(Number(o[key]))) throw new Error(`Invalid --${key}`);
     o[key] = Number(o[key]);
@@ -85,6 +101,8 @@ export function filename(o) {
   const name = [o.listeners === 'all' ? 'all' : `R${o.reach}`, o.reply === 'yes' ? 'reply' : 'noreply',
     o.listeners !== 'all' && Number(o.listeners) !== 20 ? `L${Number(o.listeners)}` : '',
     o.movement === 'yes' ? '' : 'still', o.beta === null ? '' : `beta${o.beta}`, `s${o.seed}`];
+  const config = configuration(o);
+  if (config) name.push(config.replyMode, createHash('sha256').update(JSON.stringify(config)).digest('hex').slice(0, 20));
   return join(o.out, `${name.filter(Boolean).join('_')}.json.gz`);
 }
 
@@ -93,12 +111,27 @@ function metadata(o) {
   return {listeners, reach: listeners === 'all' ? null : o.reach, reply, movement, catalog, beta, seed, rounds};
 }
 
+function configuration(o) {
+  if (o['reply-mode'] === 'weighted' && o.diagnostics === 'no' && o['reply-probability'] === null && !o['global-slots']) return null;
+  const sorted = s => [...s].sort((a, b) => a - b);
+  return {schema: 1, ...metadata(o), replyMode: o['reply-mode'], diagnostics: o.diagnostics === 'yes',
+    snapshots: sorted(o.snapshots), detail: sorted(o.detail), person: o.person, first: o.first,
+    ...(o['reply-probability'] === null ? {} : {replyProbability: o['reply-probability']}),
+    ...(o['global-slots'] ? {globalSlots: o['global-slots']} : {})};
+}
+
 function simulate(o) {
   const model = new Model(catalog(o.catalog), {
     seed: o.seed, reach: o.reach, beta: o.beta, reply: o.reply === 'yes', movement: o.movement === 'yes',
-    listeners: o.listeners === 'all' ? 'all' : Number(o.listeners),
+    listeners: o.listeners === 'all' ? 'all' : Number(o.listeners), replyMode: o['reply-mode'],
+    replyProbability: o['reply-probability'] ?? 1, globalSlots: o['global-slots'],
   });
   const output = {...metadata(o), snapshots: {}};
+  const config = configuration(o);
+  if (config) output.configuration = config;
+  const diagnostics = [];
+  const audienceWindows = [];
+  let mix = null;
   const heard = new Array(Math.ceil(o.rounds / 100) * 2).fill(0);
   const sizes = new Uint32Array(Math.max(0, o.rounds * perRound - cascadeStart));
   const details = [], first = [], trail = [];
@@ -107,6 +140,17 @@ function simulate(o) {
     if (o.snapshots.has(r)) output.snapshots[r] = model.snapshot();
     if (r === o.rounds) break;
     const block = Math.floor(r / 100) * 2, detailed = o.detail.has(r);
+    if (o.diagnostics === 'yes' && r % 100 === 0) {
+      model.window = {start: r, end: Math.min(r + 100, o.rounds), pending: 0, eligible: 0, noAlternative: 0,
+        declined: 0, replies: 0, opposed: 0, ties: 0};
+      diagnostics.push(model.window);
+    }
+    if (o['global-slots'] && r % 100 === 0) {
+      mix = {start: r, end: Math.min(r + 100, o.rounds), turns: Math.min(100, o.rounds - r) * perRound,
+        localSlots: 0, globalSlots: 0, localShortfall: 0, turnsShort: 0, globalNear: 0, globalFar: 0,
+        localRejected: 0, globalNearRejected: 0, globalFarRejected: 0, distanceSumRadii: 0};
+      audienceWindows.push(mix);
+    }
     for (let u = 0; u < perRound; u++) {
       const t = r * perRound + u;
       const {speaker, statement, replyTo} = model.utter();
@@ -120,12 +164,34 @@ function simulate(o) {
       if (r < o.first) first.push(speaker.id, statement, parent);
       const log = detailed ? [] : null;
       const count = model.drawAudience(speaker.id);
+      if (mix) {
+        const local = model.localDrawn, short = count - o['global-slots'] - local;
+        mix.localSlots += local;
+        mix.globalSlots += count - local;
+        mix.localShortfall += short;
+        mix.turnsShort += Number(short > 0);
+      }
       heard[block] += count;
       for (let i = 0; i < count; i++) {
         const p = model.people[model.ids[i]], watched = detailed || p.id === o.person;
         const c = watched ? model.cosine(p, statement) : 0, knew = p.knows[statement];
+        let far = false;
+        if (mix) {
+          const distance = Math.hypot(p.x - speaker.x, p.y - speaker.y);
+          mix.distanceSumRadii += distance / PARAMETERS.radius;
+          if (i >= model.localDrawn) {
+            far = distance > model.limit;
+            if (far) mix.globalFar++;
+            else mix.globalNear++;
+          }
+        }
         const ok = model.listen(p, statement, speaker);
         if (!ok) {
+          if (mix) {
+            if (i < model.localDrawn) mix.localRejected++;
+            else if (far) mix.globalFarRejected++;
+            else mix.globalNearRejected++;
+          }
           p.source = t; p.root = root;
           heard[block + 1]++;
         }
@@ -146,6 +212,9 @@ function simulate(o) {
   output.stats = model.stats;
   output.opposedReplies = model.stats.replies ? model.opposed / model.stats.replies : null;
   output.heard = heard;
+  if (o.diagnostics === 'yes') output.diagnostics = diagnostics.map((w, i) => ({...w,
+    turns: (w.end - w.start) * perRound, hearings: heard[2 * i], rejections: heard[2 * i + 1]}));
+  if (o['global-slots']) output.audienceWindows = audienceWindows;
   if (details.length) output.details = details;
   if (o.person >= 0) output.trail = trail;
   if (first.length) output.first = first;
@@ -161,12 +230,16 @@ function checkExisting(file, o) {
   catch (cause) { throw new Error(`Invalid gzip/JSON: ${file}`, {cause}); }
   const people = PARAMETERS.people, snaps = [...o.snapshots].filter(r => r <= o.rounds);
   const logged = [...o.detail].filter(r => r < o.rounds);
+  const config = configuration(o);
   // The former narrative logged only utterances 0..399. The example also
   // uses 421. Accept this one upgrade only if all preexisting data agree.
-  const legacy = o.seed === 40203 && o.reach === 20 && o.reply === 'yes' && o.person === 218 &&
+  const legacy = !config && o.seed === 40203 && o.reach === 20 && o.reply === 'yes' && o.person === 218 &&
     o.first === 200 && logged.length === 2 && o.detail.has(0) && o.detail.has(1) &&
     d.details?.length === people && d.details.every((entry, i) => entry.utterance === i);
   if (Object.entries(metadata(o)).some(([key, v]) => d[key] !== v) ||
+      JSON.stringify(d.configuration ?? null) !== JSON.stringify(config) ||
+      (config?.diagnostics && d.diagnostics?.length !== Math.ceil(o.rounds / 100)) ||
+      (config?.globalSlots && d.audienceWindows?.length !== Math.ceil(o.rounds / 100)) ||
       d.stats?.messages !== o.rounds * people || d.heard?.length !== Math.ceil(o.rounds / 100) * 2 ||
       Object.keys(d.snapshots ?? {}).length !== snaps.length || snaps.some(r => d.snapshots[r]?.length !== people) ||
       (!legacy && (d.details?.length ?? 0) !== logged.length * people) ||

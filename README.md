@@ -1,7 +1,7 @@
 # Polarization without puppeteers
 
-Code, data, and results of the article *Polarization without puppeteers: an agent-based model of counterpoint and
-reach*, by Rodrigo da Silva Guerra (Universidade Federal do Rio Grande, ORCID
+Code, data, and results of the article *Polarization without puppeteers: counterpoint, reach, and the persistence of
+division*, by Rodrigo da Silva Guerra (Universidade Federal do Rio Grande, ORCID
 [0000-0003-4011-0901](https://orcid.org/0000-0003-4011-0901)).
 
 ## Contents
@@ -32,6 +32,10 @@ pip install -r requirements.txt
 The numbers, tables, and figures follow from the measures stored in `results/`, in about a minute:
 
 ```bash
+python3 analysis/verify_revision.py
+```
+
+```bash
 python3 analysis/make_numbers.py
 ```
 
@@ -49,7 +53,22 @@ experiments/run_all.sh
 python3 analysis/measure.py
 ```
 
-After that, run `make_numbers.py` and `figures.py` again.
+After measuring the original grid, reconstruct the final-state coverage used in Fig. 4, then run `make_numbers.py`
+and `figures.py` again:
+
+```bash
+python3 analysis/coverage.py --raw-main results/raw/main --reference results/measures/main.json --out results/measures/coverage_main.json
+```
+
+`results/revision_numbers.json` contains audited summaries for the revision, including paired comparisons and the
+optional N1, N3 and N4 runs. `make_numbers.py` includes it under `revision` without changing the original keys. Its
+source digests identify the per-seed audit files used to generate the summary. The optional conditions are not part
+of the original 5,562-run grid; use the separate commands below. The short route uses the deposited coverage and
+revision summaries. Reproducing the original grid does not by itself regenerate summaries of the optional arms.
+The six source files in `results/revision_inputs/` include the measured records for N1, N3 and N4. The verification
+command checks their hashes and reconstructs the exact revision summary in memory. The deposited data are
+measurements and audit summaries, not the complete raw simulation archive. The simulation commands regenerate raw
+outputs from the frozen catalog; they do not regenerate the text catalog or require a language-model account.
 
 The simulations are deterministic: a given seed and set of options produce the same trajectory.
 
@@ -74,14 +93,65 @@ JOBS=4 experiments/run_all.sh --group main --reach 20
 The preview counts files by name without running the model. Combine `--group`, `--seed` and `--reach` to select a
 subset. On Apple Silicon the default worker count uses the number of performance cores when available. Override it
 with `--jobs` or `JOBS`. Use `--out` to put a new batch in a separate directory. The shell script resolves relative
-paths from the repository root. `analysis/measure.py --raw PATH` changes its input only, not where it writes measures.
-Use a complete batch for the article totals.
+paths from the repository root. To measure a batch outside the reference directory, pass both `--raw INPUT` and
+`--out OUTPUT` to `analysis/measure.py`. Use a complete batch for the article totals.
 
 Rerun the batch command after an interruption. It checks the gzip stream, stored parameters and requested logs
 before skipping completed files. The example with counterpoint needs listeners at utterances 384 and 421. The batch
 now records rounds 0 and 1 for that run. If an older file logged only round 0, the simulator regenerates the run and
 replaces the file only if all previously recorded data match. Other incompatible files stop the batch. Use a fresh
 output directory after changing the catalog, rules or tracked person, which are not fully identified by the file format.
+
+### N1: uniform choice on the same issue
+
+The original batch does not run these optional conditions. Use a new output directory:
+
+```bash
+experiments/run_all.sh --group n1 --out /path/to/n1/raw
+experiments/run_all.sh --group n1-reference --out /path/to/n1/raw
+python3 analysis/measure.py --raw /path/to/n1/raw --out /path/to/n1 n1 n1-reference
+```
+
+`n1` runs the 100 main seeds at reach 20. When the speaker has a pending rejection and remembers other statements
+on that issue, this condition chooses uniformly among those statements. The original condition uses the same
+candidates with angular weighting. Both consume the rejection once and use the usual memory-wide draw if there
+is no alternative. Both use the existing choice draw; diagnostics use no random draws. `n1-reference` reruns the
+two original arms only to record diagnostics and check that the earlier data are unchanged.
+
+These groups keep listener logs at round indices 50 and 100 (including both intermediate receptions and final
+outcomes in the analysis), and counters in successive 100-round windows. The counters distinguish turns with a
+pending rejection, eligible turns, turns with no alternative, eligible turns without a reply, replies, opposed
+replies, sign-rule ties, utterances, receptions and rejections. In the silent control, eligibility is logged but
+does not trigger a reply. Opt-in raw filenames carry a configuration fingerprint; existing files are checked
+against their stored options before reuse. The original batch still uses its canonical filenames.
+
+### N3: frequency of replying
+
+```bash
+experiments/run_all.sh --group n3 --out /path/to/n3/raw
+python3 analysis/measure.py --raw /path/to/n3/raw --out /path/to/n3 n3
+```
+
+The N3 grid runs the 100 main seeds at reach 20 for each of five probabilities (0.05, 0.10, 0.25, 0.50 and 0.75).
+Apply the probability once per turn, only when there is a pending rejection and at least one eligible same-issue
+alternative. The independent reply-gate stream does not change the original choice draw. A declined response
+consumes the rejection, uses that draw to sample the entire memory and has no parent. The explicit extremes
+`--reply-probability 0` and `--reply-probability 1` reproduce the silent and weighted arms, respectively. The batch
+does not rerun those endpoints; it retains the N1 logging windows and adds no new measurement definitions.
+
+### N4: mixed local and global audiences
+
+```bash
+experiments/run_all.sh --group n4 --out /path/to/n4/raw
+python3 analysis/measure.py --raw /path/to/n4/raw --out /path/to/n4 n4
+```
+
+For each of the 100 main seeds, N4 runs with and without counterpoints. For each turn, `--reach 3 --global-slots 5`
+draws up to 15 eligible local listeners, then fills the audience to 20 from the remaining agents, excluding the
+speaker. The global draws use a separate random stream; a global draw can still pick a nearby listener. The
+model delivers to the local draws first, then to the global draws. Setting `--global-slots 0` preserves the
+original audience rule. The raw output records filled local and global slots, local shortfalls, actual distances,
+and reception rejections by sampling origin and distance, in 100-round windows.
 
 ### Numerical checks and timing
 

@@ -201,5 +201,9 @@ for name, title, *chosen in SHOWN:
 N['bl.coesao'] = int(100 * min(cohesion))
 table('blocs', rows)
 
+revision = os.path.join(RESULTS, 'revision_numbers.json')
+if os.path.exists(revision):
+    with open(revision) as f:
+        N['revision'] = json.load(f)
 json.dump(N, open(os.path.join(RESULTS, 'numbers.json'), 'w'), indent=0, sort_keys=True)
-print(len(N), 'numbers')
+print(len(N), 'keys')
