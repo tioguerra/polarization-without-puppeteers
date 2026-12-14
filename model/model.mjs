@@ -45,7 +45,7 @@ function replyTable({n, k, vectors, issues}) {
 }
 
 // Seeded mulberry32 streams, with Box-Muller normals.
-class Random {
+export class Random {
   spare = null;
   constructor(seed) { this.state = seed >>> 0; }
   next() {
@@ -297,7 +297,7 @@ export class Model {
     return p.norm / P.memory <= EPSILON ? 0 : this.dot(p, statement) / p.norm;
   }
 
-  accepts(p, statement) {
+  accepts(p, statement, externalDraw = null) {
     if (this.beta !== null) {
       const u = this.reception.next();
       // The slope of the logistic function is bounded by |beta|/4. Only
@@ -318,13 +318,24 @@ export class Model {
     if (Math.abs(t) > 1e-7) return t > 0;
     const c = this.cosine(p, statement);
     if (Math.abs(c) > EPSILON) return c > 0;
+    if (externalDraw !== null) return externalDraw < .5;
     if (this.window) this.window.ties++;
     return this.reception.next() < .5;
   }
 
-  learn(p, statement) {
+  offer(p, statement, replacement, tie) {
+    if (this.beta !== null) throw new Error('N6 requires sign acceptance');
+    if (!this.accepts(p, statement, tie)) return 'rejected';
+    if (p.knows[statement]) return 'known';
+    const issue = this.issues[statement];
+    const present = this.people.some(q => q.memory.some(i => this.issues[i] === issue));
+    this.learn(p, statement, replacement);
+    return present ? 'learned' : 'return';
+  }
+
+  learn(p, statement, replacement = null) {
     const {vectors, k} = this.data, {memory, knows, vector: sum} = p;
-    const slot = Math.floor(this.forgetting.next() * P.memory), old = memory[slot];
+    const slot = Math.floor((replacement ?? this.forgetting.next()) * P.memory), old = memory[slot];
     knows[old] = 0; knows[statement] = 1;
     // splice then append, not replacement in place: choice indexes this order.
     memory.copyWithin(slot, slot + 1);
@@ -334,7 +345,7 @@ export class Model {
       const a = statement * k, b = old * k;
       for (let d = 0; d < k; d++) sum[d] += vectors[a + d] - vectors[b + d];
     }
-    this.stats.learned++;
+    if (replacement === null) this.stats.learned++;
   }
 
   choose(p) {

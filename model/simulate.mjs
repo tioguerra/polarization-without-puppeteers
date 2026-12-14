@@ -14,7 +14,7 @@ import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync} 
 import {join, resolve} from 'node:path';
 import {threadId} from 'node:worker_threads';
 import {gunzipSync, gzipSync} from 'node:zlib';
-import {Model, PARAMETERS} from './model.mjs';
+import {Model, PARAMETERS, Random} from './model.mjs';
 
 const DATA = join(import.meta.dirname, '../catalog/data');
 const catalogs = new Map();
@@ -23,7 +23,7 @@ const defaults = {
   reach: '1', listeners: '20', reply: 'yes', movement: 'yes', catalog: 'usual', beta: '', seed: '1', rounds: '3000',
   snapshots: '0,10,25,50,100,250,500,1000,1500,2000,2500,3000', out: 'results/raw/other',
   detail: '', person: '-1', first: '0', 'skip-existing': 'no', 'reply-mode': 'weighted', diagnostics: 'no',
-  'reply-probability': '', 'global-slots': '0',
+  'reply-probability': '', 'global-slots': '0', renew: '0',
 };
 
 function catalog(name) {
@@ -92,6 +92,8 @@ export function parseOptions(args) {
     if (values.some(v => !/^\d+$/.test(v))) throw new Error(`Invalid --${key}`);
     o[key] = new Set(values.map(Number));
   }
+  if (!['0','0.001'].includes(o.renew) || (o.renew !== '0' && o.beta !== null)) throw new Error('Invalid --renew');
+  o.renew = Number(o.renew);
   if (!o.out) throw new Error('Invalid --out');
   o.out = resolve(o.out);
   return o;
@@ -112,9 +114,9 @@ function metadata(o) {
 }
 
 function configuration(o) {
-  if (o['reply-mode'] === 'weighted' && o.diagnostics === 'no' && o['reply-probability'] === null && !o['global-slots']) return null;
+  if (o['reply-mode'] === 'weighted' && o.diagnostics === 'no' && o['reply-probability'] === null && !o['global-slots'] && !o.renew) return null;
   const sorted = s => [...s].sort((a, b) => a - b);
-  return {schema: 1, ...metadata(o), replyMode: o['reply-mode'], diagnostics: o.diagnostics === 'yes',
+  return {schema: 1, ...(o.renew ? {renew: o.renew} : {}), ...metadata(o), replyMode: o['reply-mode'], diagnostics: o.diagnostics === 'yes',
     snapshots: sorted(o.snapshots), detail: sorted(o.detail), person: o.person, first: o.first,
     ...(o['reply-probability'] === null ? {} : {replyProbability: o['reply-probability']}),
     ...(o['global-slots'] ? {globalSlots: o['global-slots']} : {})};
@@ -129,6 +131,8 @@ function simulate(o) {
   const output = {...metadata(o), snapshots: {}};
   const config = configuration(o);
   if (config) output.configuration = config;
+  const external = o.renew ? new Random(o.seed ^ 0xd2511f53) : null;
+  if (external) output.offers = [];
   const diagnostics = [];
   const audienceWindows = [];
   let mix = null;
@@ -201,6 +205,13 @@ function simulate(o) {
           if (p.id === o.person) trail.push([t, statement, cosine, outcome]);
         }
       }
+      // All four draws are unconditional given a hit, even for a known or rejected statement.
+      if (external && external.next() < o.renew) {
+        const statementId = Math.floor(external.next() * model.n);
+        const agent = Math.floor(external.next() * perRound);
+        const outcome = model.offer(model.people[agent], statementId, external.next(), external.next());
+        output.offers.push([t, agent, statementId, outcome]);
+      }
       if (log) details.push({utterance: t, speaker: speaker.id, statement, parent, listeners: log});
     }
   }
@@ -238,6 +249,7 @@ function checkExisting(file, o) {
     d.details?.length === people && d.details.every((entry, i) => entry.utterance === i);
   if (Object.entries(metadata(o)).some(([key, v]) => d[key] !== v) ||
       JSON.stringify(d.configuration ?? null) !== JSON.stringify(config) ||
+      (config?.renew && !Array.isArray(d.offers)) ||
       (config?.diagnostics && d.diagnostics?.length !== Math.ceil(o.rounds / 100)) ||
       (config?.globalSlots && d.audienceWindows?.length !== Math.ceil(o.rounds / 100)) ||
       d.stats?.messages !== o.rounds * people || d.heard?.length !== Math.ceil(o.rounds / 100) * 2 ||

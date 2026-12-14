@@ -17,6 +17,7 @@ division*, by Rodrigo da Silva Guerra (Universidade Federal do Rio Grande, ORCID
 | `tests/` | reproducibility checks and timing comparisons with the original revision |
 | `analysis/` | measures, numbers, tables, and figures |
 | `results/` | measures of every run, data of the example community, numbers, tables, and figures |
+| `results/response/`, `results/offers/`, `results/sensitivity/` | reply probability, outside offers, and sensitivity of the classification (Online Resource 1, Sections S11 to S13) |
 
 ## Requirements
 
@@ -153,6 +154,51 @@ model delivers to the local draws first, then to the global draws. Setting `--gl
 original audience rule. The raw output records filled local and global slots, local shortfalls, actual distances,
 and reception rejections by sampling origin and distance, in 100-round windows.
 
+### Finer reply probabilities
+
+```bash
+experiments/run_all.sh --group fine --out /path/to/fine/raw
+python3 analysis/response.py /path/to/response.json --historic /path/to/n1/raw/n1-reference /path/to/n3/raw/n3 --fine /path/to/fine/raw/fine
+python3 analysis/gates.py /path/to/fine/raw/fine /path/to/response.json /path/to/gates.json
+```
+
+The `fine` group repeats the N3 design at four probabilities chosen after seeing the N3 results (0.30, 0.35, 0.40
+and 0.45), 400 runs with the same 100 seeds. It changes only the list of probabilities, not the simulator.
+`response.py` counts the outcomes at round 3,000 for the eleven probabilities from 0 to 1, with paired comparisons
+between neighboring values, the shares of eligible turns, replies and late rejections, and bounds for the share of
+pending rejections that were overwritten before the listener spoke. `gates.py` reports which of the three criteria
+of strict polarization fail in communities with two blocs. `results/response/` holds both outputs.
+
+### Outside offers
+
+```bash
+experiments/run_all.sh --group n6 --out /path/to/n6/raw
+python3 analysis/offers.py /path/to/n1/raw/n1-reference /path/to/n1/n1-reference.json /path/to/n6/raw/n6 /path/to/offers
+```
+
+With `--renew 0.001`, after the reactions to each utterance the simulator draws, with probability 0.001, one
+statement and one person uniformly and offers the statement to that person. The person applies the usual sign rule
+and, on accepting a statement not yet remembered, forgets one at random. An offer moves nobody, changes no pending
+rejection, triggers no reply and is not counted as an utterance. A separate random stream fixes the schedule of
+offers, so both arms of a seed receive the same offers. The raw output lists each offer with its outcome: `rejected`,
+`known`, `learned`, or `return` when nobody in the community remembered the issue. The group runs the 100 main seeds
+at reach 20 with and without counterpoints, and `--renew 0` reproduces the original runs. `offers.py` compares
+these 200 runs with the `n1-reference` runs of the same seeds. `results/offers/` holds one row per run, the paired
+differences, and the summary.
+
+### Sensitivity of the classification
+
+```bash
+python3 analysis/sensitivity.py /path/to/historic --raw results/raw/main results/raw/neutral /path/to/n1/raw/n1-reference /path/to/n3/raw/n3 --measures /path/to/n1/n1-reference.json /path/to/n3/n3.json
+python3 analysis/sensitivity.py /path/to/fine --fine /path/to/fine/raw/fine
+```
+
+`sensitivity.py` repeats the classification at round 3,000 with cosine distance thresholds of 0.4, 0.5 and 0.6,
+minimum bloc sizes of 2.5%, 5% and 10%, and minimum shares of 90%, 95% and 99% in the sign checks. It also computes
+a continuous opposition, the mean of max(0, −cosine) over all pairs of people. The first command checks its counts
+against the stored measures and `results/revision_numbers.json` before writing. `results/sensitivity/` holds the
+tables, with one row per community in `communities.csv`, per cut in `cuts.csv` and per condition in `summary.csv`.
+
 ### Numerical checks and timing
 
 Only same-issue pairs can be counterpoints. The simulator stores their squared angles and opposition signs instead of
@@ -169,6 +215,7 @@ than `10⁻⁶` from the estimated probability. The slope of the probability is 
 ```bash
 node --test --test-concurrency=1 tests/*.test.mjs
 python3 -B tests/test_analysis.py -v
+python3 -B tests/test_sensitivity.py -v
 node tests/benchmark.mjs --reach 20 --seed 40203 --repeat 3
 ```
 
